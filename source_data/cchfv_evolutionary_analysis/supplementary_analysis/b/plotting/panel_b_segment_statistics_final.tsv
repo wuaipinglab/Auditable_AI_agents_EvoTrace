@@ -1,0 +1,4 @@
+segment	n_tips	n_clusters	purity	typing_rows_verified	n_long_branches_compressed	long_branch_threshold_subs_site	compressed_display_length_subs_site	scale_bar_subs_site
+S	432	10	0.975	432	6	0.08	0.03	0.05
+M	399	21	1.0	399	19	0.08	0.03	0.05
+L	421	10	1.0	421	6	0.08	0.03	0.05

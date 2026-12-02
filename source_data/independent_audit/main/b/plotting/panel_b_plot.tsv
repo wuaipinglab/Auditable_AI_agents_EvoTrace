@@ -1,0 +1,5 @@
+metric	count	denominator	rate	ci_low	ci_high	interval
+Fault detection	162	162	1.0	0.9768365591570956	1.0	two-sided 95% Wilson score interval
+Exact localization	162	162	1.0	0.9768365591570956	1.0	two-sided 95% Wilson score interval
+Clean acceptance	18	18	1.0	0.8241207763533425	1.0	two-sided 95% Wilson score interval
+Severity agreement	180	180	1.0	0.9791045020783868	1.0	two-sided 95% Wilson score interval

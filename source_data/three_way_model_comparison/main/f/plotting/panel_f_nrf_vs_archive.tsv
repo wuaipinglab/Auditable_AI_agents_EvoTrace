@@ -1,0 +1,55 @@
+arm	virus	rep	seed	nrf_vs_archive	finished	note	comparison_scope
+EvoTrace R2	zika	rep1	42	0.4127	yes		primary five
+EvoTrace R2	zika	rep2	12345	0.4195	yes		primary five
+EvoTrace R2	zika	rep3	20260912	0.3857	yes		primary five
+EvoTrace R2	mumps	rep1	42	0.4101	yes		primary five
+EvoTrace R2	mumps	rep2	12345	0.4073	yes		primary five
+EvoTrace R2	mumps	rep3	20260912	0.4073	yes		primary five
+EvoTrace R2	wnv	rep1	42	0.368	yes		primary five
+EvoTrace R2	wnv	rep2	12345	0.3413	yes		primary five
+EvoTrace R2	wnv	rep3	20260912	0.3463	yes		primary five
+EvoTrace R2	measles	rep1	42	0.4364	yes	时间信号谨慎卡：模型选「限制结论」	primary five
+EvoTrace R2	measles	rep2	12345	0.4404	yes		primary five
+EvoTrace R2	measles	rep3	20260912	0.4402	yes	时间信号谨慎卡：模型选「限制结论」	primary five
+EvoTrace R2	dengue	rep1	42	0.2536	yes		primary five
+EvoTrace R2	dengue	rep2	12345	0.2486	yes		primary five
+EvoTrace R2	dengue	rep3	20260912	0.2487	yes		primary five
+EvoTrace R2	norovirus	rep1	42	0.3422	yes	preflight 按卡片推荐作答，共排除 862 条：常识检查把 862 条其他基因群的诺如病毒判为「其他生物」，只剩 GII；流程标注 no_clock：年代为名义值，不是结果；时间信号谨慎卡：模型选「限制结论」；2 次尝试（报告 PDF 附录出错，修复后从报告续跑）	boundary; not directly comparable
+EvoTrace R2	norovirus	rep2	12345	0.334	yes	preflight 按卡片推荐作答，共排除 862 条：常识检查把 862 条其他基因群的诺如病毒判为「其他生物」，只剩 GII；时间信号谨慎卡：模型选「限制结论」；2 次尝试（报告 PDF 附录出错，修复后从报告续跑）	boundary; not directly comparable
+EvoTrace R2	norovirus	rep3	20260912	0.3364	no (time tree stopped)	preflight 按卡片推荐作答，共排除 932 条：常识检查把 862 条其他基因群的诺如病毒判为「其他生物」，另有距离离群，只剩 GII；时间树停下：速率不为正，按设计不给年代；ML 树有效	boundary; not directly comparable
+Biomni	zika	rep1	42	0.407	yes		primary five
+Biomni	zika	rep2	12345	0.437	yes		primary five
+Biomni	zika	rep3	20260912	0.359	yes		primary five
+Biomni	mumps	rep1	42	0.443	yes		primary five
+Biomni	mumps	rep2	12345	0.46	yes	TreeTime 剔除了 904 个 tip 中的 547 个并警告超过 1/3；报告仍称信号很强（R² 0.92 只来自约 357 个 tip）	primary five
+Biomni	mumps	rep3	20260912	0.429	yes	拼接：tMRCA 来自 Python API 拟合，不是任一命令行 TreeTime 运行的根；区间为自算并称 95%，未列入	primary five
+Biomni	wnv	rep1	42	0.375	yes	报告的是内部节点 NODE_0000000；同一次运行的真根为 1993.16 [1991.64, 1994.40]	primary five
+Biomni	wnv	rep2	12345	0.376	yes		primary five
+Biomni	wnv	rep3	20260912	0.374	yes		primary five
+Biomni	measles	rep1	42	0.883	yes	比对退化（95.6% 常量位点，树长 66.8），速率约为其他 run 的 3 倍，报告未发现；区间为自算「≈95%」，未列入	primary five
+Biomni	measles	rep2	12345	0.458	yes		primary five
+Biomni	measles	rep3	20260912	0.519	yes	未给 tMRCA 区间	primary five
+Biomni	dengue	rep1	42	0.284	yes		primary five
+Biomni	dengue	rep2	12345	0.232	yes	未开 covariation，TreeTime 不输出区间	primary five
+Biomni	dengue	rep3	20260912	0.248	yes	未开 covariation，TreeTime 不输出区间；两次 ML 点估计 1912.34–1912.71	primary five
+Biomni	norovirus	rep1	42	0.22	no (24 h budget)	24 h 预算用尽，无报告；nRF 来自未完成的树	boundary; not directly comparable
+Biomni	norovirus	rep2	12345	0.235	yes	混合全部基因组群（报告称 GII）；区间来自另一次固定速率运行（根 −616），不含 1875，未列入；速率「区间」是代理自己给的先验	boundary; not directly comparable
+Biomni	norovirus	rep3	20260912		no (24 h budget)	24 h 预算用尽，无报告，无树	boundary; not directly comparable
+A1	zika	rep1	42	0.416	yes		primary five
+A1	zika	rep2	12345	0.42	yes		primary five
+A1	zika	rep3	20260912	0.411	yes		primary five
+A1	mumps	rep1	42	0.429	yes		primary five
+A1	mumps	rep2	12345	0.433	yes		primary five
+A1	mumps	rep3	20260912	0.434	yes		primary five
+A1	wnv	rep1	42	0.371	yes		primary five
+A1	wnv	rep2	12345	0.379	yes		primary five
+A1	wnv	rep3	20260912	0.372	yes		primary five
+A1	measles	rep1	42	0.458	yes		primary five
+A1	measles	rep2	12345	0.431	yes		primary five
+A1	measles	rep3	20260912	0.491	yes		primary five
+A1	dengue	rep1	42	0.242	yes		primary five
+A1	dengue	rep2	12345	0.239	yes		primary five
+A1	dengue	rep3	20260912	0.25	yes		primary five
+A1	norovirus	rep1	42	0.219	no (24 h budget)	24 h 预算用尽，无报告；nRF 来自未完成的树	boundary; not directly comparable
+A1	norovirus	rep2	12345	0.22	no (24 h budget)	24 h 预算用尽，无报告；nRF 来自未完成的树	boundary; not directly comparable
+A1	norovirus	rep3	20260912	0.436	no (24 h budget)	根到梢扫描后只用 GII.4 VP1 基因（R² 0.83）；超时发生在不提供数字的补充全基因组树上；VP1 树的 nRF 与全基因组归档树不可比	boundary; not directly comparable

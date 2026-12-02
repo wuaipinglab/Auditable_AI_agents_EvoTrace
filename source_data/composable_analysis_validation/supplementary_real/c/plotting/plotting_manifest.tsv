@@ -1,0 +1,6 @@
+table	column	plotting_role
+panel_b_patristic.tsv	dataset	observation_key
+panel_b_patristic.tsv	rep	observation_key
+panel_b_patristic.tsv	series	grouping_or_display_class
+panel_b_patristic.tsv	pearson	plotted_value
+panel_b_patristic.tsv	spearman	plotted_value

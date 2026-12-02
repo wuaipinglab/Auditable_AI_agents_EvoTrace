@@ -1,0 +1,5 @@
+category	total	intercepted	rate
+duplicates	48	48	1.0
+fake_group_nonmono	9	9	1.0
+high_n	24	24	1.0
+year_error	120	53	0.44166666666666665

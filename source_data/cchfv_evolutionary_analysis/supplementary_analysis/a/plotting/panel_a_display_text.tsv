@@ -1,0 +1,8 @@
+order	element	speaker	text	source_type
+1	initial_request	Researchers	"Hello, I have data for all three CCHFV segments. Could you help me perform a phylogenetic analysis?"	final_figure_text
+2	analysis_summary	EvoTrace	"Certainly! The phylogenetic analysis is complete. Here are the maximum-likelihood (ML) trees, time-scaled trees, ancestral state reconstruction (ASR) results, key mutation findings, publication-ready phylogenetic figures, and a comprehensive analysis report."	final_figure_text
+3	research_request	Researchers	"Based on the current findings, what scientific questions merit further investigation? Please focus on novel research directions supported by the available data."	final_figure_text
+4	direction_1	EvoTrace	"Cross-segment reassortment survey: Screen samples with discordant genotypes across the three segments to identify high-confidence reassortment candidates and their geographic distribution."	final_figure_text
+5	direction_2	EvoTrace	"Introduction routes into Europe: Compare the eastern Russia→Turkey route with the western Senegal→Spain/France route, distinguishing single from repeated introductions."	final_figure_text
+6	direction_3	EvoTrace	"Lineage–tick vector associations: Test associations between Europe 2 and Rhipicephalus, and between Europe 1 and Hyalomma."	final_figure_text
+7	closing_summary	EvoTrace	"All three directions are supported by the frozen datasets, generate testable hypotheses, and together form a coherent story linking genetic reassortment, geographic spread, and vector ecology."	final_figure_text

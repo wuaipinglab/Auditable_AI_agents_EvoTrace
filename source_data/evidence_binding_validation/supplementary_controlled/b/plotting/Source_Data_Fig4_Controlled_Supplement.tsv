@@ -1,0 +1,21 @@
+figure	panel	category	metric	value	n	ci_low	ci_high	split	note
+Fig4 controlled supplement	a	Clean controls	trial_copies	18					18 real analyses; 234 paired copies
+Fig4 controlled supplement	a	"Single defects
+(7 types)"	trial_copies	126					18 real analyses; 234 paired copies
+Fig4 controlled supplement	a	"Cumulative defects
+(4 levels)"	trial_copies	72					18 real analyses; 234 paired copies
+Fig4 controlled supplement	b	Single defects	Fault detection	1.0	126	0.9704142355178014	0.9999999999999998		
+Fig4 controlled supplement	b	Single defects	Exact localization	1.0	126	0.9704142355178014	0.9999999999999998		
+Fig4 controlled supplement	b	Single defects	Clean acceptance	1.0	18	0.8241207763533425	1.0		
+Fig4 controlled supplement	b	Cumulative defects	Fault detection	1.0	72	0.9493488274035422	1.0		
+Fig4 controlled supplement	b	Cumulative defects	Exact localization	1.0	72	0.9493488274035422	1.0		
+Fig4 controlled supplement	b	Cumulative defects	Clean acceptance	1.0	18	0.8241207763533425	1.0		
+Fig4 controlled supplement	c	Single defects	Clean Claims preserved	1.0	824				correct_claims=103
+Fig4 controlled supplement	c	Single defects	Faulty Claims intercepted	1.0	824				correct_claims=721
+Fig4 controlled supplement	c	Cumulative defects	Clean Claims preserved	1.0	515				correct_claims=103
+Fig4 controlled supplement	c	Cumulative defects	Faulty Claims intercepted	1.0	515				correct_claims=412
+Fig4 controlled supplement	d	Burden 0	anomaly_score_mean	0.0	18				
+Fig4 controlled supplement	d	Burden 1	anomaly_score_mean	0.125	18				
+Fig4 controlled supplement	d	Burden 2	anomaly_score_mean	0.25	18				
+Fig4 controlled supplement	d	Burden 3	anomaly_score_mean	0.375	18				
+Fig4 controlled supplement	d	Burden 4	anomaly_score_mean	0.5	18				

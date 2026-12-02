@@ -1,0 +1,10 @@
+table	column	plotting_role
+panel_g_truth_recovery.tsv	check	annotation_or_source_metadata
+panel_g_truth_recovery.tsv	atom	observation_key
+panel_g_truth_recovery.tsv	planted	annotation_or_source_metadata
+panel_g_truth_recovery.tsv	recovered	annotation_or_source_metadata
+panel_g_truth_recovery.tsv	false_positives	annotation_or_source_metadata
+panel_g_truth_recovery.tsv	criterion	annotation_or_source_metadata
+panel_g_truth_recovery.tsv	planted_n	plotted_value
+panel_g_truth_recovery.tsv	recovered_n	plotted_value
+panel_g_truth_recovery.tsv	source	annotation_or_source_metadata

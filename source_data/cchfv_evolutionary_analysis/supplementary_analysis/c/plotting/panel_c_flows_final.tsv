@@ -1,0 +1,30 @@
+S	M	L	n	n_candidate	n_high
+Europe 1	Europe 1	Europe 1	135	0	0
+Asia 1	Asia 1	Asia 1	30	0	0
+Asia 2	Asia 1	Asia 1	28	28	0
+Asia 2	Asia 1	Asia 2	25	25	0
+Africa 3	Africa 3	Africa 3	22	0	0
+unclassified_clade_3	unclassified_clade_7	unclassified_clade_1	9	0	0
+Asia 2	Asia 2	Asia 2	8	0	0
+Africa 3	Asia 2	Africa 3	7	7	7
+unclassified_clade_4	unclassified_clade_1	unclassified_clade_2	5	0	0
+Africa 3	unclassified_clade_11	Africa 3	4	0	0
+Asia 1	Asia 2	Asia 1	4	4	4
+Asia 2	Asia 2	Asia 1	4	4	0
+Europe 2	Europe 2	Europe 2	4	0	0
+Asia 2	unclassified_clade_3	Asia 1	3	3	0
+Asia 2	unclassified_clade_9	unclassified_clade_3	3	0	0
+unclassified_clade_2	unclassified_clade_8	Africa 3	3	0	0
+unclassified_clade_3	unclassified_clade_6	unclassified_clade_1	3	0	0
+Africa 3	unclassified_clade_10	Africa 3	2	0	0
+Asia 2	unclassified_clade_11	unclassified_clade_3	2	0	0
+unclassified_clade_2	Africa 3	Africa 3	2	0	0
+Africa 3	unclassified_clade_8	Africa 3	1	0	0
+Asia 1	Asia 1	Asia 2	1	1	0
+Asia 1	Asia 2	Asia 2	1	1	1
+Asia 1	unclassified_clade_2	Asia 1	1	0	0
+Asia 2	unclassified_clade_12	Asia 2	1	0	0
+Asia 2	unclassified_clade_3	unclassified_clade_3	1	0	0
+Europe 2	Europe 1	Europe 2	1	1	0
+unclassified_clade_3	unclassified_clade_4	unclassified_clade_1	1	0	0
+unclassified_clade_5	Africa 3	Africa 3	1	0	0

@@ -1,0 +1,48 @@
+unit_id	unit_name_en	literature_unit_id	literature_unit_name_en	implementation_status	in_tiered_validation	validation_exclusion_reason	atom	domain	unit_verified	unit_failed	unit_other	diagnostic_verified	diagnostic_failed	diagnostic_other	cross-method_verified	cross-method_failed	cross-method_other	landmine_verified	landmine_failed	landmine_other	truth_verified	truth_failed	truth_other	official_verified	official_failed	official_other	highest_tier	n_evidence
+metadata_curation	Metadata curation	metadata_curation	Metadata curation	yes	yes		metadata_curation	Data & QC	4	0	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	landmine	7
+sequence_qc	Sequence QC	sequence_qc	Sequence QC	yes	yes		sequence_qc	Data & QC	3	0	0	0	0	0	0	0	0	2	0	0	1	0	0	0	0	0	truth	6
+subsampling	Dereplication and subsampling	subsampling	Dereplication and subsampling	yes	yes		subsampling	Data & QC	2	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	landmine	3
+alignment_trimming	Alignment trimming and masking	alignment_trimming	Alignment trimming and masking	yes	yes		alignment_trimming	Alignment	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	2
+codon_alignment	Codon alignment	codon_alignment	Codon alignment	partial	yes		codon_alignment	Alignment	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	2
+msa	Multiple sequence alignment	msa	Multiple sequence alignment	yes	yes		msa	Alignment	4	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	truth	5
+branch_support	Branch support	branch_support	Branch support	yes	yes		branch_support	Trees	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	2
+distance_tree	Distance tree	distance_tree	Distance tree	yes	yes		distance_tree	Trees	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	1
+ml_tree	Maximum-likelihood tree	ml_tree	Maximum-likelihood tree	yes	yes		ml_tree	Trees	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	2	0	0	official	4
+model_selection	Model selection	model_selection	Model selection	yes	yes		model_selection	Trees	1	0	0	0	0	0	1	0	0	0	0	0	1	1	0	0	0	0	truth	4
+network	Phylogenetic network	network	Phylogenetic network	yes	yes		network	Trees	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	1
+sensitivity_models	Model and prior sensitivity	sensitivity_analysis	Sensitivity analysis	yes	yes		sensitivity_models	Trees	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	cross-method	2
+topology_test	Topology test	topology_test	Topology test	yes	yes		topology_test	Trees	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	truth	2
+dating_ml	Fast dating (ML or least squares)	molecular_dating	Molecular dating	yes	yes		dating_ml	Time (ML)	1	0	0	0	0	0	2	0	0	0	0	0	1	0	0	2	0	0	official	6
+temporal_signal	Temporal signal	temporal_signal	Temporal signal	yes	yes		temporal_signal	Time (ML)	0	0	0	2	0	0	0	0	0	2	0	0	0	0	0	4	0	0	official	8
+bayesian_tree	Bayesian tree	bayesian_tree	Bayesian tree	yes	yes		bayesian_tree	Bayesian	2	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	truth	3
+birth_death	Birth-death models	birth_death	Birth-death models	yes	yes		birth_death	Bayesian	5	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	truth	6
+clock_model_comparison	Clock model comparison	clock_model_comparison	Clock model comparison	yes	yes		clock_model_comparison	Bayesian	4	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	truth	5
+continuous_phylogeography	Continuous phylogeography	continuous_phylogeography	Continuous phylogeography	yes	yes		continuous_phylogeography	Bayesian	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	3
+dating_bayesian	Bayesian dating	molecular_dating	Molecular dating	yes	yes		dating_bayesian	Bayesian	4	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	truth	7
+host_trait_bayesian	Bayesian host trait reconstruction	host_trait_reconstruction	Host trait reconstruction	yes	yes		host_trait_bayesian	Bayesian	3	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	truth	4
+mcmc_diagnostics	MCMC diagnostics	mcmc_diagnostics	MCMC diagnostics	yes	yes		mcmc_diagnostics	Bayesian	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	diagnostic	3
+phylogeo_bayesian	Bayesian discrete phylogeography	discrete_phylogeography	Discrete phylogeography	yes	yes		phylogeo_bayesian	Bayesian	3	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	truth	4
+skyline_bayesian	Bayesian skyline	coalescent_skyline	Coalescent skyline	yes	yes		skyline_bayesian	Bayesian	3	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	truth	4
+structured_coalescent	Structured coalescent	structured_coalescent	Structured coalescent	yes	yes		structured_coalescent	Bayesian	4	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	truth	5
+recombination_breakpoints	Recombination breakpoints	recombination_detection	Recombination detection	partial	yes		recombination_breakpoints	Recombination	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	2
+recombination_tree_screen	Recombination screen on a tree	recombination_detection	Recombination detection	yes	yes		recombination_tree_screen	Recombination	1	0	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	truth	3
+clade_definition	Clade definition	clade_definition	Clade definition	yes	yes		clade_definition	Typing & clusters	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	1
+clusters_threshold	Threshold clusters	transmission_clusters	Transmission clusters	yes	yes		clusters_threshold	Typing & clusters	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	1
+clusters_tree	Tree-based clusters	transmission_clusters	Transmission clusters	yes	yes		clusters_tree	Typing & clusters	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	2
+lineage_label_transfer	Type label transfer along the tree	lineage_assignment	Lineage assignment	yes	yes		lineage_label_transfer	Typing & clusters	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	1
+lineage_nomenclature	Lineage by a nomenclature tool	lineage_assignment	Lineage assignment	partial	yes		lineage_nomenclature	Typing & clusters	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	1
+snp_distance	Pairwise SNP distances	pairwise_distance	Pairwise distance	yes	yes		snp_distance	Typing & clusters	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	1
+host_trait_ml	Host trait reconstruction (ML)	host_trait_reconstruction	Host trait reconstruction	yes	yes		host_trait_ml	Space & host (ML)	0	0	0	0	0	0	0	0	0	1	0	0	2	0	0	0	0	0	truth	3
+introduction_counting	Introduction counting	introduction_counting	Introduction counting	yes	yes		introduction_counting	Space & host (ML)	2	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	truth	3
+phylogeo_ml	Discrete phylogeography (ML)	discrete_phylogeography	Discrete phylogeography	yes	yes		phylogeo_ml	Space & host (ML)	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	truth	2
+ancestral_sequence	Ancestral sequences	ancestral_sequence	Ancestral sequences	yes	yes		ancestral_sequence	Sites & mutations	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	2	0	0	official	4
+homoplasy	Recurrent mutations	homoplasy	Recurrent mutations	yes	yes		homoplasy	Sites & mutations	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	1
+mutation_annotation	Mutation annotation	mutation_annotation	Mutation annotation	yes	yes		mutation_annotation	Sites & mutations	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	1
+branch_selection	Branch-level selection	branch_selection	Branch-level selection	yes	yes		branch_selection	Selection & resistance	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	1
+gene_selection	Gene-level selection	gene_selection	Gene-level selection	yes	yes		gene_selection	Selection & resistance	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	1
+resistance_mutations	Resistance mutations	resistance_mutations	Resistance mutations	partial	yes		resistance_mutations	Selection & resistance	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	2
+site_selection	Site-level selection	site_selection	Site-level selection	yes	yes		site_selection	Selection & resistance	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	truth	2
+diversity_statistics	Diversity statistics	diversity_statistics	Diversity statistics	yes	yes		diversity_statistics	Popgen	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	1
+population_structure	Population structure	population_structure	Population structure	yes	yes		population_structure	Popgen	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	1
+skyline_classic	Classic or generalized skyline	coalescent_skyline	Coalescent skyline	yes	yes		skyline_classic	Demography	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	2
+sensitivity_subsampling	Resampling sensitivity	sensitivity_analysis	Sensitivity analysis	yes	yes		sensitivity_subsampling	Sensitivity	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	unit	2

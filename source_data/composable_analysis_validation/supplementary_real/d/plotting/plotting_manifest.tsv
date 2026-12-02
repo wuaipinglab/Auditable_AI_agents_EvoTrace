@@ -1,0 +1,11 @@
+table	column	plotting_role
+panel_c_tmrca.tsv	dataset	observation_key
+panel_c_tmrca.tsv	rep	observation_key
+panel_c_tmrca.tsv	our_tmrca	plotted_value
+panel_c_tmrca.tsv	ci_low	interval_or_fraction
+panel_c_tmrca.tsv	ci_high	interval_or_fraction
+panel_c_tmrca.tsv	official_tmrca	plotted_value
+panel_c_tmrca.tsv	same_root_tmrca	annotation_or_source_metadata
+panel_c_tmrca.tsv	same_root_ci_low	interval_or_fraction
+panel_c_tmrca.tsv	same_root_ci_high	interval_or_fraction
+panel_c_tmrca.tsv	plotted_in_range	annotation_or_source_metadata

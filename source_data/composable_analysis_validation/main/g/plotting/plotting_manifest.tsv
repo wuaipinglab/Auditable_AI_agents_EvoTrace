@@ -1,0 +1,8 @@
+table	column	plotting_role
+panel_f_landmine.tsv	landmine	annotation_or_source_metadata
+panel_f_landmine.tsv	label	annotation_or_source_metadata
+panel_f_landmine.tsv	atom	observation_key
+panel_f_landmine.tsv	planted_signal	annotation_or_source_metadata
+panel_f_landmine.tsv	planted_hit	plotted_value
+panel_f_landmine.tsv	clean_quiet	plotted_value
+panel_f_landmine.tsv	source	annotation_or_source_metadata

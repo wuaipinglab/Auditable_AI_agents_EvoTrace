@@ -1,0 +1,3 @@
+chain	max_abs_delta	exact	display	legacy_display_reference
+CCHFV raw → figure data	0	yes	0 (exact)	5e-5 (4-dp rounding reference; not a universal acceptance threshold)
+CCHFV robustness recompute	0	yes	0 (exact)	5e-5 (4-dp rounding reference; not a universal acceptance threshold)

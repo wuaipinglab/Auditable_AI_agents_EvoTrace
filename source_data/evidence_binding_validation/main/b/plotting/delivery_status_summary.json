@@ -1,0 +1,16 @@
+{
+  "cases": 233,
+  "decision": {
+    "human_signoff_required": 233
+  },
+  "report_signoff": {
+    "not_performed": 233
+  },
+  "semantic_selfcheck": {
+    "unavailable": 233
+  },
+  "independent_node": {
+    "False": 233
+  },
+  "native_field_level_maps": 0
+}

@@ -1,0 +1,4 @@
+failure_class	n_runs	total_runs
+tMRCA sanity gate	20	215
+Negative rate (no-signal)	4	215
+TreeTime crash (no-signal)	2	215

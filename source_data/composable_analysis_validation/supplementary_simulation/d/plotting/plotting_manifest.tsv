@@ -1,0 +1,8 @@
+table	column	plotting_role
+panel_f_runtime.tsv	run_id	observation_key
+panel_f_runtime.tsv	tips	grouping_or_display_class
+panel_f_runtime.tsv	rate_class	grouping_or_display_class
+panel_f_runtime.tsv	wall_seconds_logged	annotation_or_source_metadata
+panel_f_runtime.tsv	wall_hours	plotted_value
+panel_f_runtime.tsv	tips_median_wall_hours	annotation_or_source_metadata
+panel_f_runtime.tsv	peak_rss_gb	plotted_value

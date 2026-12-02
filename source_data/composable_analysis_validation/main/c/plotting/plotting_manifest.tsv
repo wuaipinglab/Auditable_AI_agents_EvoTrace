@@ -1,0 +1,6 @@
+table	column	plotting_role
+panel_a_topology.tsv	dataset	observation_key
+panel_a_topology.tsv	series	grouping_or_display_class
+panel_a_topology.tsv	rep_a	observation_key
+panel_a_topology.tsv	rep_b	observation_key
+panel_a_topology.tsv	nrf	plotted_value

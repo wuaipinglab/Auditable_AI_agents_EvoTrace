@@ -1,0 +1,55 @@
+dataset	series	rep_a	rep_b	nrf
+zika	vs_official	1		0.4546839299314547
+zika	vs_official	2		0.4638233054074638
+zika	vs_official	3		0.447067783701447
+mumps	vs_official	1		0.4652996845425867
+mumps	vs_official	2		0.4700315457413249
+mumps	vs_official	3		0.4668769716088328
+wnv	vs_official	1		0.4128561961563949
+wnv	vs_official	2		0.4181577203445991
+wnv	vs_official	3		0.4075546719681908
+measles	vs_official	1		0.4846625766871165
+measles	vs_official	2		0.4776511831726556
+measles	vs_official	3		0.4758983347940403
+dengue	vs_official	1		0.27045149754135
+dengue	vs_official	2		0.2728356429742214
+dengue	vs_official	3		0.2695574430040232
+norovirus	vs_official	1		0.2103737113402062
+norovirus	vs_official	2		0.214561855670103
+norovirus	vs_official	3		0.21875
+zika	vs_official_ufboot95	1		0.3444
+zika	vs_official_ufboot95	2		0.3468
+zika	vs_official_ufboot95	3		0.3534
+mumps	vs_official_ufboot95	1		0.3021
+mumps	vs_official_ufboot95	2		0.3048
+mumps	vs_official_ufboot95	3		0.3163
+wnv	vs_official_ufboot95	1		0.3054
+wnv	vs_official_ufboot95	2		0.3113
+wnv	vs_official_ufboot95	3		0.3129
+measles	vs_official_ufboot95	1		0.3519
+measles	vs_official_ufboot95	2		0.3469
+measles	vs_official_ufboot95	3		0.3487
+dengue	vs_official_ufboot95	1		0.2176
+dengue	vs_official_ufboot95	2		0.208
+dengue	vs_official_ufboot95	3		0.2117
+norovirus	vs_official_ufboot95	1		0.198
+norovirus	vs_official_ufboot95	2		0.1893
+norovirus	vs_official_ufboot95	3		0.1951
+zika	between_replicates	1	2	0.2857142857142857
+zika	between_replicates	1	3	0.2897196261682243
+zika	between_replicates	2	3	0.2576769025367156
+mumps	between_replicates	1	2	0.3744911804613297
+mumps	between_replicates	1	3	0.3744911804613297
+mumps	between_replicates	2	3	0.3880597014925373
+wnv	between_replicates	1	2	0.2925948223961469
+wnv	between_replicates	1	3	0.2998193859121011
+wnv	between_replicates	2	3	0.3178807947019867
+measles	between_replicates	1	2	0.3442359249329759
+measles	between_replicates	1	3	0.3211796246648793
+measles	between_replicates	2	3	0.3233243967828418
+dengue	between_replicates	1	2	0.1996726677577741
+dengue	between_replicates	1	3	0.2002182214948172
+dengue	between_replicates	2	3	0.2004909983633387
+norovirus	between_replicates	1	2	0.1566188197767145
+norovirus	between_replicates	1	3	0.1588516746411483
+norovirus	between_replicates	2	3	0.1390749601275917

@@ -1,0 +1,6 @@
+check	atom	planted	recovered	false_positives	criterion	planted_n	recovered_n	source
+Host transitions counted from true states	host_trait_ml	>=3 planted	every planted transition (exact)	0	recovered == planted; 0 dropped	5	5	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f); tests/test_truth_recovery.py
+Host-transition direction, mugration	host_trait_ml	bat->human history	dominant direction correct	0	direction correct; count bounded 1..planted			validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f); tests/test_truth_recovery.py
+Introductions counted from true states	introduction_counting	>=2 into focal place	exact count; 'multiple' verdict	0	count == planted	6	6	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f); tests/test_truth_recovery.py
+Introduction source, mugration	phylogeo_ml	Asia source	source recovered	0	source correct; count bounded			validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f); tests/test_truth_recovery.py
+FEL positive sites (HyPhy, real run)	site_selection	2 codons (6, 16)	2/2 recovered	0	0 false positives; dN>dS at both	2	2	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f); tests/test_truth_recovery.py

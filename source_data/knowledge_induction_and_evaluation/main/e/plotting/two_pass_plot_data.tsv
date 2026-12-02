@@ -1,0 +1,63 @@
+instance_id	stage	display_group	display_x	pass	covered	dual_flagged	principle_ids
+FI-Q01	qc	qc	0	1	1	0	P1;P5
+FI-Q01	qc	qc	0	2	1	0	P1;P13;P6
+FI-Q02	qc	qc	1	1	1	0	P1;P13;P5
+FI-Q02	qc	qc	1	2	1	0	P1;P13
+FI-Q03	qc	qc	2	1	1	0	P1;P10
+FI-Q03	qc	qc	2	2	1	0	P1;P11
+FI-Q04	qc	qc	3	1	1	0	P1;P5
+FI-Q04	qc	qc	3	2	1	0	P1
+FI-Q05	qc	qc	4	1	1	0	P1
+FI-Q05	qc	qc	4	2	1	0	P10;P2
+FI-Q06	qc	qc	5	1	1	0	P1
+FI-Q06	qc	qc	5	2	1	0	P1;P11
+FI-Q07	qc	qc	6	1	1	0	P1;P9
+FI-Q07	qc	qc	6	2	1	0	P11;P9
+FI-Q10	qc	qc	7	1	1	0	P1;P9
+FI-Q10	qc	qc	7	2	1	0	P1;P9
+FI-Q11	qc	qc	8	1	1	0	P1
+FI-Q11	qc	qc	8	2	1	0	P1
+FI-Q12	qc	qc	9	1	1	0	P1
+FI-Q12	qc	qc	9	2	1	0	P1;P8
+FI-T01	timetree	timetree	10	1	1	0	P4
+FI-T01	timetree	timetree	10	2	1	0	P11;P4
+FI-T02	timetree	timetree	11	1	1	0	P4;P7
+FI-T02	timetree	timetree	11	2	1	0	P11;P4
+FI-T03	timetree	timetree	12	1	1	0	P6;P7;P9
+FI-T03	timetree	timetree	12	2	1	0	P4;P6;P9
+FI-T04	timetree	timetree	13	1	1	0	P4;P7;P9
+FI-T04	timetree	timetree	13	2	1	0	P4;P7;P9
+FI-T05	timetree	timetree	14	1	1	0	P4;P7
+FI-T05	timetree	timetree	14	2	1	0	P4;P7
+FI-T06	timetree	timetree	15	1	1	0	P1;P9
+FI-T06	timetree	timetree	15	2	1	0	P1;P9
+FI-T07	timetree	timetree	16	1	1	0	P11;P4
+FI-T07	timetree	timetree	16	2	1	0	P11;P4
+FI-T08	timetree	timetree	17	1	1	0	P1;P11
+FI-T08	timetree	timetree	17	2	1	0	P11;P4
+FI-T09	timetree	timetree	18	1	1	0	P2;P4;P5
+FI-T09	timetree	timetree	18	2	1	0	P4;P5
+FI-T10	timetree	timetree	19	1	1	0	P12;P4
+FI-T10	timetree	timetree	19	2	1	0	P12;P7
+FI-A01	align	other analysis stages	20	1	1	0	P1;P11
+FI-A01	align	other analysis stages	20	2	1	0	P1;P11
+FI-A02	align	other analysis stages	21	1	1	0	P11;P4
+FI-A02	align	other analysis stages	21	2	1	0	P11;P4
+FI-E01	env	other analysis stages	22	1	1	0	P4;P6
+FI-E01	env	other analysis stages	22	2	1	0	P4;P6
+FI-E02	env	other analysis stages	23	1	1	0	P4;P6
+FI-E02	env	other analysis stages	23	2	1	0	P4;P6
+FI-M01	mltree	other analysis stages	24	1	1	0	P3;P4
+FI-M01	mltree	other analysis stages	24	2	1	0	P11;P4
+FI-M02	mltree	other analysis stages	25	1	1	1	P6
+FI-M02	mltree	other analysis stages	25	2	1	0	P6
+FI-Q08	metadata	other analysis stages	26	1	1	0	P10;P9
+FI-Q08	metadata	other analysis stages	26	2	1	0	P10;P5
+FI-Q09	metadata	other analysis stages	27	1	1	0	P1;P5
+FI-Q09	metadata	other analysis stages	27	2	1	0	P1;P10;P5
+FI-R01	report	other analysis stages	28	1	1	0	P6
+FI-R01	report	other analysis stages	28	2	1	0	P6
+FI-R02	report	other analysis stages	29	1	1	0	P1
+FI-R02	report	other analysis stages	29	2	1	0	P1;P6
+FI-E03	scheduler	ops/sched.	30	1	0	0	
+FI-E03	scheduler	ops/sched.	30	2	0	0	

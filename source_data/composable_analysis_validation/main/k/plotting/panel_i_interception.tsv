@@ -1,0 +1,7 @@
+check	n	total	kind	note	source
+Shuffled-date negative control: judged weak; report downgrades dating confidence	2.0	2.0	negative control	both shuffled replicates weak_temporal_signal; report warnings verified 2/2	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f) caveats
+ModelFinder key components match truth	12.0	12.0	truth check	6 simulated models x 2 replicates	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f) caveats
+Picked model = model used for tree (-mfreq F)	12.0	12.0	cross-method	8/12 with default frequency candidates	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f) caveats
+Prior-dominated birth-death parameters auto-flagged, never reported as estimates	9.0	9.0	interception	sampling_proportion & become_uninfectious_rate flagged in all reps	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f) caveats
+Wrong roots: caution	5.0	8.0	interception	Five cautions occurred on wrong roots	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f) caveats
+Correct roots: false caution	0.0	2.0	interception	No false cautions occurred on correct roots	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f) caveats

@@ -1,0 +1,3 @@
+table	role	x	y
+panel_b_qc_interception.tsv	four aggregated QC categories	rate	category
+panel_b_qc_interception_by_run.tsv	three independent date-error runs and other per-run QC evidence	rate	category and run_id

@@ -1,0 +1,7 @@
+check	n_pass	n_total	threshold	note	source
+Clock rate in 95% HPD	10	10	>=8/10	median error 2.8% (posterior medians)	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f) caveats
+Root date in 95% HPD	10	10	>=8/10	median error 5.5% of sampling span	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f) caveats
+Skygrid grid points in 95% HPD	23	23	>=0.75 of points	growth trend read correctly	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f) caveats
+Clock-model comparison direction	2	2	stage decision rule	strict truth -> strict; relaxed truth -> relaxed	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f) caveats
+Posterior >=0.95 branches in true tree	23	23	>=0.90	0/28 true branches rejected (<0.05)	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f) caveats
+Long chains judged converged	11	11	ESS>=200, R-hat<=1.01	short chain flagged with 11 parameters named	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f) caveats

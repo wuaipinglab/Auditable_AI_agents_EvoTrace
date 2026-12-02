@@ -1,0 +1,7 @@
+table	column	plotting_role
+panel_b_support_composition.tsv	dataset	observation_key
+panel_b_support_composition.tsv	rep	observation_key
+panel_b_support_composition.tsv	n_internal	annotation_or_source_metadata
+panel_b_support_composition.tsv	frac_ufboot_ge95	plotted_value
+panel_b_support_composition.tsv	frac_ufboot_80_95	plotted_value
+panel_b_support_composition.tsv	frac_ufboot_lt80	plotted_value

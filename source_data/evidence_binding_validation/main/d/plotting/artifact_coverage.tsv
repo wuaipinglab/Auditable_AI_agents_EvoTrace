@@ -1,0 +1,9 @@
+key	label	applicable	available	hash_match	available_unverified	missing	reference_hash
+raw_sequences	Sequence input	233	233	0	0	0	False
+raw_metadata	Sample information	233	233	0	0	0	False
+diagnostic	Temporal-signal check	233	233	0	0	0	False
+ml_tree	Initial tree	233	233	0	0	0	False
+time_manifest	Integrity record	233	207	0	0	26	False
+time_tree	Dated tree	233	227	207	20	6	True
+branch_lengths	Branch lengths	233	227	207	20	6	True
+clock_summary	Clock summary	233	227	0	0	6	False

@@ -1,0 +1,7 @@
+lineage	genus	count	tick_derived_rows	percent	isolate_count	tick_derived_isolates	isolate_percent
+Europe 1	Hyalomma	55	86	63.953488372093	19	32	59.375
+Europe 1	Rhipicephalus	1	86	1.16279069767442	1	32	3.125
+Europe 1	Tick_unspecified	30	86	34.8837209302326	12	32	37.5
+Europe 2	Hyalomma	1	16	6.25	1	8	12.5
+Europe 2	Rhipicephalus	15	16	93.75	7	8	87.5
+Europe 2	Tick_unspecified	0	16	0	0	8	0

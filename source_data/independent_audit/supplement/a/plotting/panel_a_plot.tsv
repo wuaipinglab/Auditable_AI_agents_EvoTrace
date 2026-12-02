@@ -1,0 +1,5 @@
+line	line_label	panels	data_provenance_checks	graphical_checks	total_checks	orchestrator_table_checks	y_position
+Figure1	Framework	3	71	65	136	0	3
+Figure2	Review knowledge	9	40843	692	41546	11	2
+Figure3	Analysis-unit validation	24	25255	593	25875	27	1
+Figure4	Evidence binding	4	63791	73	63870	6	0

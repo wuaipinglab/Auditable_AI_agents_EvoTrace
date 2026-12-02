@@ -1,0 +1,14 @@
+country	longitude	latitude	segments_with_samples	n_segment_metadata_sets	n_reassortant_candidates	n_high_confidence
+India	79.0	22.5	SML	3	43	0
+China	104.0	35.0	SML	3	18	0
+South Africa	24.0	-29.0	SML	3	6	6
+Pakistan	69.3	30.0	SML	3	6	3
+Kazakhstan	67.0	48.0	SML	3	3	0
+Oman	57.0	21.0	SML	3	2	2
+Tajikistan	71.0	38.8	SML	3	2	1
+Turkmenistan	59.4	38.9	SML	3	2	0
+Afghanistan	66.0	34.0	SML	3	1	1
+Namibia	17.0	-22.3	SML	3	1	1
+Turkey	35.3	39.0	SML	3	1	0
+United Arab Emirates	54.2	24.2	SML	3	1	0
+Uzbekistan	63.2	41.7	SML	3	1	0

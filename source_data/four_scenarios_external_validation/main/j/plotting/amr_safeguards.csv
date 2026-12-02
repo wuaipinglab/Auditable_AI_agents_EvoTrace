@@ -1,0 +1,12 @@
+control,metric,value,detail
+masked_rrdr,masked_isolates,20,
+masked_rrdr,masked_called_rpoB_in_unmasked_run,19,
+masked_rrdr,masked_called_rpoB_in_masked_run,0,
+masked_rrdr,min_unreadable_per_rpoB_site,20,"{""rpoB:435"": 20, ""rpoB:445"": 21, ""rpoB:450"": 20, ""rpoB:452"": 22}"
+pan_susceptible,isolates,47,
+pan_susceptible,isolates_with_panel_mutation,7,ERR13260155:rpoB:S450L;ERR13260548:rpoB:H445R;ERR13260551:katG:S315T;ERR13260564:rpoB:H445Y;ERR13260568:rpoB:S450L;ERR13260569:rpoB:S450L;ERR13261589:rpoB:S450L
+pan_susceptible,all_labelled_susceptible_to_all_tested_drugs,1,
+ecoli_numbered_panel,rpoB_carriers_in_unmodified_run,75,
+ecoli_numbered_panel,rpoB_calls_emitted,0,
+ecoli_numbered_panel,misnumbered_panel_skipped,1,hiv1_rt:organism_mismatch;mtb_rpoB_ecoli_misnumbered:wild_type_mismatch
+ecoli_numbered_panel,verdict_mentions_rpoB_not_screened,0,

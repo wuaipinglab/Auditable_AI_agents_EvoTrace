@@ -1,0 +1,6 @@
+table	column	plotting_role
+panel_d_clockrate.tsv	dataset	observation_key
+panel_d_clockrate.tsv	rep	observation_key
+panel_d_clockrate.tsv	official_r2t_slope_shared	annotation_or_source_metadata
+panel_d_clockrate.tsv	our_rate	plotted_value
+panel_d_clockrate.tsv	clock_class	grouping_or_display_class

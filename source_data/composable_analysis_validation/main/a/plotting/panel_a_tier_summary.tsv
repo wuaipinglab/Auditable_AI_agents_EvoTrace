@@ -1,0 +1,7 @@
+tier	atoms_highest	n_verified	n_failed	source
+unit	22	84	0	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f)
+diagnostic	1	6	0	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f)
+cross-method	1	4	0	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f)
+landmine	2	10	0	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f)
+truth	17	20	2	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f)
+official	4	10	0	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f)

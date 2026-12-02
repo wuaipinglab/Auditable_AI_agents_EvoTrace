@@ -1,0 +1,5 @@
+condition	prompt_plus_completion_tokens
+self-mined	1063790
+pipeline_induction	975889
+pipeline_full_with_assignment	4914445
+per_unit_assignment_component	3938556

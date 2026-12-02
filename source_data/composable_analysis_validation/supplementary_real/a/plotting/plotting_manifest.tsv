@@ -1,0 +1,7 @@
+table	column	plotting_role
+panel_e_monophyly.tsv	dataset	observation_key
+panel_e_monophyly.tsv	rep	observation_key
+panel_e_monophyly.tsv	n_label_groups	annotation_or_source_metadata
+panel_e_monophyly.tsv	official_frac	plotted_value
+panel_e_monophyly.tsv	our_frac	plotted_value
+panel_e_monophyly.tsv	delta_labels	annotation_or_source_metadata

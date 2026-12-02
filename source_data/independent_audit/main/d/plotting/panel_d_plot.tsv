@@ -1,0 +1,5 @@
+line	line_label	data_provenance_checks	graphical_checks	total_checks	y_position	source_basis
+Figure1	Framework	58	23	81	3	Initial Figure 5 raster; data/provenance includes orchestrator table checks; marker positions calibrated against the log axis and total arithmetic
+Figure2	Review knowledge	40603	678	41281	2	Initial Figure 5 raster; data/provenance includes orchestrator table checks; marker positions calibrated against the log axis and total arithmetic
+Figure3	Analysis-unit validation	24948	593	25541	1	Initial Figure 5 raster; data/provenance includes orchestrator table checks; marker positions calibrated against the log axis and total arithmetic
+Figure4	Evidence binding	63797	73	63870	0	Initial Figure 5 raster; data/provenance includes orchestrator table checks; marker positions calibrated against the log axis and total arithmetic

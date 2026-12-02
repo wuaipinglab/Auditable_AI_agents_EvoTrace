@@ -1,0 +1,4 @@
+table	column	plotting_role
+panel_c_treetime_failures.tsv	failure_class	annotation_or_source_metadata
+panel_c_treetime_failures.tsv	n_runs	plotted_value
+panel_c_treetime_failures.tsv	total_runs	annotation_or_source_metadata

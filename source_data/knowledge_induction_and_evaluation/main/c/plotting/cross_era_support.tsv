@@ -1,0 +1,14 @@
+principle_id	name	name_zh	papers_pre2025	paper_share_pre2025	units_pre2025	papers_post2025	paper_share_post2025	induced_2024
+P6	Reproducibility of procedures	步骤的可重复性	1144	0.8201	5233	397	0.8429	yes
+P1	Sampling validity	抽样有效性	1096	0.7857	3849	385	0.8174	partial
+P8	Claim-evidence correspondence	结论与证据相符	1084	0.7771	3798	382	0.811	yes
+P4	Model-data adequacy	模型与数据的匹配	1015	0.7276	3634	328	0.6964	yes
+P7	Uncertainty and statistical reporting	不确定性与统计报告	617	0.4423	1169	219	0.465	yes
+P2	Data sufficiency	数据充分性	565	0.405	871	187	0.397	partial
+P11	Stability under defensible alternatives	在合理替代方案下的稳健性	426	0.3054	684	124	0.2633	partial
+P5	Validity of external anchors	外部锚定信息的有效性	394	0.2824	622	113	0.2399	no
+P10	Faithful data coding	数据编码忠实性	345	0.2473	633	110	0.2335	yes
+P3	Completeness of the search	检索的完备性	328	0.2351	483	129	0.2739	partial
+P12	Hypothesis–data independence	假设与数据的独立性	149	0.1068	215	53	0.1125	partial
+P13	Polarity of evolutionary change	演化变化方向的极性	134	0.0961	176	43	0.0913	no
+P9	Procedure validity	程序有效性	94	0.0674	144	35	0.0743	no

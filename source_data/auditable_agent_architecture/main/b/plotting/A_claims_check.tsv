@@ -1,0 +1,32 @@
+id	claim	expected	recomputed	source	verdict	note
+A-01	13 journals	13	13	corpus_summary.json:by_journal	pass	
+A-02	13 本期刊清单逐名一致	claimed 13-name list	Communications Biology;F1000Research;Genome Biology;Nature;Nature Communications;PLOS Biology;PLOS Computational Biology;PLOS Genetics;PLOS Neglected Tropical Diseases;PLOS ONE;PLOS Pathogens;Wellcome Open Research;eLife	corpus_summary.json:by_journal keys	pass	
+A-03	检索/检查论文数 4,753	4753	4753	corpus_summary.json:checked	pass	
+A-04	有公开审稿 2,302 篇	2302	2302	corpus_summary.json:with_reviews	pass	
+A-05	其中病原体 922 篇	922	922	corpus_summary.json:pathogen	pass	
+A-06	审稿文本 ~1,164 万词	约 11,640,000	11,637,689 (= 1163.8 万)	corpus_summary.json:review_words	pass	1163.8 万，四舍五入口径内;上游 mining 文档自述『约 1,160 万』
+A-07	有效批评来自 1,872 篇论文（图上 1,872 papers）	1872	1872	report_numbers.json:papers	pass	
+A-08	抽取批评 30,468 条	30468	30468	extraction_summary.json:units	pass	30,468 为原始抽取条数;经核验后 29,347 条 (report_numbers:units_verified)
+A-09	图上 ~29k critiques（约 2.9 万条）	~29000	in_scope=28,989, verified=29,347	report_numbers.json:in_scope/units_verified	pass	28,989 在范围内 / 29,347 已核验,均约 2.9 万
+A-10	236 pitfalls	236	236	pitfalls.tsv data rows	pass	
+A-11	归纳 234 + 样本外扩展新增 2 = 236	234 + 2	extend added 2; total 236	report_numbers.json:pitfalls_added_by_extend/pitfalls	pass	principles_before_extend=13, 扩展未新增原则
+A-12	13 principles	13	13	principles.tsv data rows; report_numbers.json:principles=13	pass	
+A-13	appendix_pitfalls.csv = 236 行且 ID 集与 pitfalls.tsv 一致	236 ids equal	appendix=236 skill=236 equal=True	主图2 appendix_pitfalls.csv vs research/reviews/out/pitfalls.tsv	pass	
+A-14	appendix_principles.csv = 13 行且 ID 集与 principles.tsv 一致	13 ids equal	appendix=13 skill=13 equal=True	主图2 appendix_principles.csv vs research/reviews/out/principles.tsv	pass	
+A-15	归纳:3 平台 287 篇（eLife/F1000/Wellcome）	287	287	report_numbers.json:induction.papers	pass	induction units=3034;3 平台即 by_journal 前 3 家(eLife 290/F1000 79/Wellcome 27 篇池)
+A-16	样本外:10 期刊 26,312 条批评	26312	26312	report_numbers.json:out_of_sample.units	pass	
+A-17	99.97% 可归入已有原则	99.97%	26055/26062 = 99.973%	report_numbers.json:out_of_sample	pass	
+A-18	盲审 p=0.45	0.45	p_two_sided=0.454	judge_summary.json:tests[principle_fit:good]	pass	仅 principle_fit:good 不显著(p=0.454);同文件 pitfall_fit 两项 p=0.032/0.031 显著——引用时口径须限定
+A-19	50 analysis units	50	50	units/out/summary.json:prevalence keys	pass	
+A-20	839 papers（Methods 挖掘）	839	839	units/out/summary.json:papers	pass	
+A-21	40 篇重编码重合度 73%	40 papers, 73%	papers=40, mean_jaccard=0.73	units/out/check.json	pass	mean Jaccard 0.73(median 0.75);2026-10-01 文档自述『编码可信度中等偏上』
+A-22	模块共现 2–6 倍于随机	2–6×	module pair lifts = [2.24, 2.4, 2.47, 3.17, 3.4, 5.33, 5.67]	units/out/summary.json:pairs	pass	模块表 5.67/5.33/3.40/3.17/2.24–2.47 均落在 [2,6];注意按问题分组的富集另有 7×/11×(不同口径,图上未引用)
+A-23	8 个人工决策门 D1–D8	D1..D8 (8)	D1,D2,D3,D4,D5,D6,D7,D8	evotrace-agent/SKILL.md '### Dx - ' sections	pass	
+A-24	横切机制:freeze lock · manifests · fail-closed · versioned（4 项）	4 items in navy figure	"ribbon_group=['Input freeze lock', 'Stage manifests', 'Fail-closed gates', 'Versioned code']; SKILL.md concepts={""freeze"": true, ""manifest"": true, ""fail-closed"": true, ""versioned"": true}"	主图1/figure1_framework.py ribbon_group ×4; evotrace-agent/SKILL.md	pass	§6 出处为 navy 图底部横带,4 项逐字命中;SKILL.md 对应概念均在(fail-closed 以『fails closed』表述,versioned 以 ## Version/runtime_environment.json 体现)
+A-25	因子货架 5 个 vendored 子 skill(名称逐一如图)	5 named	README.md;VENDORED.json;beast-export;clock-signal-check;hyphy-selection;phylo-tree-plot;reassort-compare;recombination-screen;resistance-screen;skyline-demography;transmission-clusters;tree-typing;usher-place	evotrace-agent/skills/	pass	skills/ 实际 vendored 共 13 项(另含 tree-typing/usher-place/beast-export 等);思路 §7 已自问是否列第 6 项
+A-26	诚实覆盖度矩阵 P11/P12 自认 Limited	P11,P12 Limited	P11,P12,P3	references/principles.md coverage matrix	pass	矩阵另列 P3 亦 Limited——思路稿说法不完备但不构成错误
+A-27	34 audits	34	INDEX.tsv ≤2026-10-17: 33 panel records + 1 code review (aud29, 无 INDEX 记录) = 34;INDEX 今日总行数 36	~/.grok/panel-audit-records/INDEX.tsv;主图5/审核总结/审核总结_详细版.md §2 批次表 22+6+1+5=34	pass-as-of	与所引出处(截至 2026-09-21 的四批)一致;此后新增 comparison/figure-main-20261019/主图2 共 3 条,现共 36 条记录——图上须注明 as-of 日期
+A-28	108 findings = 38 MAJOR + 53 MINOR + 17 NOTE	108 = 38+53+17	审核总结_详细版.md §2/§5 表:合计 38 MAJOR/53 MINOR/17 NOTE = 108	主图5/审核总结/审核总结_详细版.md	pass-as-of	去重口径(共享问题计 1 次、final_package 三版本重复计 1 次);按审核事件计 MAJOR 为 45——同一文档已自披露,口径透明
+A-29	0 BLOCKER	0	INDEX.tsv ≤2026-10-17: BLOCKER=0;INDEX 今日: BLOCKER=1 (figure-main-20261019, 2026-10-19)	~/.grok/panel-audit-records/INDEX.tsv verdict column	STALE	所述 34 次审核范围内属实(0 BLOCKER);但 2026-10-19 起归档库已含 1 条 BLOCKER 记录,图上若以现在时陈述须改为 as-of 口径
+A-30	图5 CCHFV 审核追加更正 C1–C7	C1..C7	C1,C2,C3,C4,C5,C6,C7	发表原始记录/Figure5…/cchf_final_投稿包副本/CORRECTIONS.md	pass	思路稿另称『三轮审核』:CORRECTIONS.md 记录了 2026-09-01 二次再生与 2026-09-22 勘误,『三轮』措辞未见逐字出处
+A-31	2026-09-22 口径更正:TreeTime 『95% CI』实为 90% HPD,图 2c/3c 已重出	90% HPD correction documented	Figure2 核查清单.md 含 90% HPD 更正记录 1 处	发表原始记录/Figure2_模拟真值验证/核查清单.md	pass	图2c 更正有直接文字证据;图3c 重出未在本轮抽查中单列证据

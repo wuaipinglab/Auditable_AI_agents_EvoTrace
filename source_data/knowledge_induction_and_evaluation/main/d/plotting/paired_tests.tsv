@@ -1,0 +1,5 @@
+model	comparison	n_pairs	n_nonzero	median_difference	mean_difference	p_one_sided	method
+deepseek-v4-pro	principles_minus_bare	60	54	0.03269999999999998	0.044684999999999996	0.015170488882640698	Wilcoxon signed-rank; nonzero pairs; average ties; tie-corrected normal approximation
+deepseek-v4-pro	principles_minus_sham	60	55	0.07749999999999999	0.08518	1.3977683794472803e-05	Wilcoxon signed-rank; nonzero pairs; average ties; tie-corrected normal approximation
+kimi-k3	principles_minus_bare	60	57	0.03870000000000004	0.011771666666666665	0.2782556602883065	Wilcoxon signed-rank; nonzero pairs; average ties; tie-corrected normal approximation
+kimi-k3	principles_minus_sham	60	54	0.02425000000000002	0.028426666666666666	0.05320727504804127	Wilcoxon signed-rank; nonzero pairs; average ties; tie-corrected normal approximation

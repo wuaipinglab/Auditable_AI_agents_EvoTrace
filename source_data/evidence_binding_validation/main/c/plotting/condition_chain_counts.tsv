@@ -1,0 +1,26 @@
+organism	condition_label	family	cases	complete	incomplete
+clock_s200_strong	Clock 200 · strong	simulation	10	8	2
+epicurve_s200_mid	Epicurve 200 · mid	simulation	10	10	0
+hky_s200_strong	HKY 200 · strong	simulation	10	9	1
+perturb_s800_strong	Perturbation 800 · strong	simulation	3	2	1
+phastsim_s200_mid	PhastSim 200 · mid	simulation	10	10	0
+phastsim_s200_strong	PhastSim 200 · strong	simulation	10	9	1
+recomb_s500_strong	Recomb. 500 · strong	simulation	3	3	0
+s1500_mid	1,500 · mid	simulation	3	2	1
+s1500_none	1,500 · none	simulation	3	3	0
+s1500_strong	1,500 · strong	simulation	3	2	1
+s200_mid	200 · mid	simulation	20	19	1
+s200_none	200 · none	simulation	10	8	2
+s200_strong	200 · strong	simulation	20	17	3
+s500_mid	500 · mid	simulation	20	18	2
+s500_none	500 · none	simulation	10	8	2
+s500_strong	500 · strong	simulation	20	17	3
+s800_mid	800 · mid	simulation	20	19	1
+s800_none	800 · none	simulation	10	8	2
+s800_strong	800 · strong	simulation	20	17	3
+dengue	Dengue-1	real	3	3	0
+measles	Measles	real	3	3	0
+mumps	Mumps	real	3	3	0
+norovirus	Norovirus	real	3	3	0
+wnv	WNV	real	3	3	0
+zika	Zika	real	3	3	0

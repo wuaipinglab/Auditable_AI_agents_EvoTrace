@@ -1,0 +1,10 @@
+destination	segment	main_tree_introduction_count	main_tree_sources	bootstrap_median	bootstrap_95pct_low	bootstrap_95pct_high	bootstrap_share_with_any	bootstrap_source_shares	bootstrap_mode	bootstrap_mode_support	replicate_source_counts
+Turkey	S	1	Russia:1	1.0	1	2	not_stored_in_fig_data		1	80	Bulgaria;Russia:1;Russia:99
+Turkey	M	1	Russia:1	1.0	1	1	not_stored_in_fig_data		1	100	Russia:100
+Turkey	L	1	Russia:1	1.0	1	1	not_stored_in_fig_data		1	99	Kosovo;Russia:1;Russia:99
+Spain	S	1	Senegal:1	0.0	0	0	0.0		0	100	
+Spain	M	2	Senegal:2	1.0	1	1	0.98	Senegal:0.98	1	98	Senegal:98
+Spain	L	2	Senegal:2	2.0	2	2	1.0	Senegal:1.0	2	100	Senegal:100
+France	S	0		1.0	1	1	1.0	South Africa:1.0	1	100	South Africa:100
+France	M	0		0.0	0	0	0.01	Senegal:0.01	0	99	Senegal:1
+France	L	2	Senegal:2	2.0	2	2	1.0	Senegal:1.0	2	100	Senegal:100

@@ -1,0 +1,3 @@
+table	role	x	y
+panel_b_paired_log2_error_ratio.tsv	107 complete paired points	scenario and tips	paired_log2_error_ratio
+panel_b_paired_summary.tsv	paired median and fixed-seed bootstrap 95% CI	scenario	median and interval

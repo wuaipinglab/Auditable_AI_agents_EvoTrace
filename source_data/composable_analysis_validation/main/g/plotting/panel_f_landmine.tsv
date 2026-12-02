@@ -1,0 +1,11 @@
+landmine	label	atom	planted_signal	planted_hit	clean_quiet	source
+L01	shuffled sampling dates	temporal_signal	weak-temporal-signal flag fires	1	1	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f); landmines.yaml
+L02	ambiguous dates	metadata_curation	date warnings written	1	1	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f); landmines.yaml
+L03	decimal-year dates	metadata_curation	metadata stage stops + warnings	1	1	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f); landmines.yaml
+L04	one place oversampled 8x	subsampling	sampling profile flags dominant place	1	1	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f); landmines.yaml
+L05	host question, no host column	host_trait_ml	blocked at D4 analysis-path gate	1	1	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f); landmines.yaml
+L06	long-branch outlier	temporal_signal	date-anomaly list (branch_z 32.53)	1	1	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f); landmines.yaml
+L07	recombinant chimera clade	recombination_tree_screen	RIPPLES flags >=1 sequence	1	1	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f); landmines.yaml
+L08	excess ambiguous bases	sequence_qc	QC excludes (high_ambiguity)	1	1	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f); landmines.yaml
+L09	duplicate FASTA ID	sequence_qc	init stage stops	1	1	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f); landmines.yaml
+L10	metadata-sequence mismatch	metadata_curation	unmatched rows reported	1	1	validation_ledger.yaml @ ci-2026-10-29-ffa492f (skill 0.9.60-dev+ffa492f); landmines.yaml

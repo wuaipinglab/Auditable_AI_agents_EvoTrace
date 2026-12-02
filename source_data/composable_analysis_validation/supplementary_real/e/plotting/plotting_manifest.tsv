@@ -1,0 +1,7 @@
+table	column	plotting_role
+panel_a_collapse.tsv	dataset	observation_key
+panel_a_collapse.tsv	rep	observation_key
+panel_a_collapse.tsv	collapse_ufboot_below	grouping_or_display_class
+panel_a_collapse.tsv	nrf	plotted_value
+panel_a_collapse.tsv	pearson	plotted_value
+panel_a_collapse.tsv	spearman	plotted_value

@@ -1,0 +1,4 @@
+table	role	x	y
+panel_c_tmrca_coverage.tsv	scenario-level conditional coverage	scenario	coverage
+panel_c_tmrca_intervals_per_run.tsv	107 delivered intervals relative to truth	interval bounds relative to truth	scenario
+panel_c_conditional_coverage_overall.tsv	overall 88/107 conditional coverage and 13/120 missing intervals	not applicable	conditional_coverage

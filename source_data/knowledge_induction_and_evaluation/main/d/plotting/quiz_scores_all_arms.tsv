@@ -1,0 +1,481 @@
+qid	journal	year	model	arm	score_final
+W2-Q001	Nature Communications	2026	deepseek-v4-pro	bare	0.1
+W2-Q001	Nature Communications	2026	deepseek-v4-pro	principles	0.25
+W2-Q001	Nature Communications	2026	deepseek-v4-pro	recall	0.0
+W2-Q001	Nature Communications	2026	deepseek-v4-pro	sham	0.1333
+W2-Q002	PLOS Computational Biology	2026	deepseek-v4-pro	bare	0.4444
+W2-Q002	PLOS Computational Biology	2026	deepseek-v4-pro	principles	0.3889
+W2-Q002	PLOS Computational Biology	2026	deepseek-v4-pro	recall	0.0
+W2-Q002	PLOS Computational Biology	2026	deepseek-v4-pro	sham	0.2778
+W2-Q003	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	bare	0.0
+W2-Q003	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	principles	0.0
+W2-Q003	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	recall	0.0
+W2-Q003	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	sham	0.0938
+W2-Q004	PLOS ONE	2026	deepseek-v4-pro	bare	0.3523
+W2-Q004	PLOS ONE	2026	deepseek-v4-pro	principles	0.3977
+W2-Q004	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q004	PLOS ONE	2026	deepseek-v4-pro	sham	0.1364
+W2-Q005	PLOS Pathogens	2026	deepseek-v4-pro	bare	0.3333
+W2-Q005	PLOS Pathogens	2026	deepseek-v4-pro	principles	0.4583
+W2-Q005	PLOS Pathogens	2026	deepseek-v4-pro	recall	0.0
+W2-Q005	PLOS Pathogens	2026	deepseek-v4-pro	sham	0.1667
+W2-Q006	eLife	2026	deepseek-v4-pro	bare	0.4167
+W2-Q006	eLife	2026	deepseek-v4-pro	principles	0.1667
+W2-Q006	eLife	2026	deepseek-v4-pro	recall	0.0
+W2-Q006	eLife	2026	deepseek-v4-pro	sham	0.0417
+W2-Q007	Nature Communications	2026	deepseek-v4-pro	bare	0.125
+W2-Q007	Nature Communications	2026	deepseek-v4-pro	principles	0.0625
+W2-Q007	Nature Communications	2026	deepseek-v4-pro	recall	0.0
+W2-Q007	Nature Communications	2026	deepseek-v4-pro	sham	0.0625
+W2-Q008	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	bare	0.25
+W2-Q008	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	principles	0.125
+W2-Q008	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	recall	0.0
+W2-Q008	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	sham	0.25
+W2-Q009	PLOS ONE	2026	deepseek-v4-pro	bare	0.3438
+W2-Q009	PLOS ONE	2026	deepseek-v4-pro	principles	0.2969
+W2-Q009	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q009	PLOS ONE	2026	deepseek-v4-pro	sham	0.1562
+W2-Q010	PLOS Computational Biology	2026	deepseek-v4-pro	bare	0.2708
+W2-Q010	PLOS Computational Biology	2026	deepseek-v4-pro	principles	0.2292
+W2-Q010	PLOS Computational Biology	2026	deepseek-v4-pro	recall	0.0
+W2-Q010	PLOS Computational Biology	2026	deepseek-v4-pro	sham	0.25
+W2-Q011	Nature	2026	deepseek-v4-pro	bare	0.1667
+W2-Q011	Nature	2026	deepseek-v4-pro	principles	0.1458
+W2-Q011	Nature	2026	deepseek-v4-pro	recall	0.0
+W2-Q011	Nature	2026	deepseek-v4-pro	sham	0.0
+W2-Q012	Nature Communications	2026	deepseek-v4-pro	bare	0.25
+W2-Q012	Nature Communications	2026	deepseek-v4-pro	principles	0.25
+W2-Q012	Nature Communications	2026	deepseek-v4-pro	recall	0.0
+W2-Q012	Nature Communications	2026	deepseek-v4-pro	sham	0.0
+W2-Q013	Nature Communications	2026	deepseek-v4-pro	bare	0.5833
+W2-Q013	Nature Communications	2026	deepseek-v4-pro	principles	0.7083
+W2-Q013	Nature Communications	2026	deepseek-v4-pro	recall	0.0
+W2-Q013	Nature Communications	2026	deepseek-v4-pro	sham	0.5417
+W2-Q014	Nature Communications	2026	deepseek-v4-pro	bare	0.3889
+W2-Q014	Nature Communications	2026	deepseek-v4-pro	principles	0.3333
+W2-Q014	Nature Communications	2026	deepseek-v4-pro	recall	0.0
+W2-Q014	Nature Communications	2026	deepseek-v4-pro	sham	0.4444
+W2-Q015	Nature Communications	2026	deepseek-v4-pro	bare	0.1136
+W2-Q015	Nature Communications	2026	deepseek-v4-pro	principles	0.1364
+W2-Q015	Nature Communications	2026	deepseek-v4-pro	recall	0.0
+W2-Q015	Nature Communications	2026	deepseek-v4-pro	sham	0.1591
+W2-Q016	Nature Communications	2026	deepseek-v4-pro	bare	0.0962
+W2-Q016	Nature Communications	2026	deepseek-v4-pro	principles	0.0962
+W2-Q016	Nature Communications	2026	deepseek-v4-pro	recall	0.0
+W2-Q016	Nature Communications	2026	deepseek-v4-pro	sham	0.0769
+W2-Q017	Nature Communications	2026	deepseek-v4-pro	bare	0.1071
+W2-Q017	Nature Communications	2026	deepseek-v4-pro	principles	0.1429
+W2-Q017	Nature Communications	2026	deepseek-v4-pro	recall	0.0
+W2-Q017	Nature Communications	2026	deepseek-v4-pro	sham	0.2143
+W2-Q018	Nature Communications	2026	deepseek-v4-pro	bare	0.2206
+W2-Q018	Nature Communications	2026	deepseek-v4-pro	principles	0.2059
+W2-Q018	Nature Communications	2026	deepseek-v4-pro	recall	0.0
+W2-Q018	Nature Communications	2026	deepseek-v4-pro	sham	0.1912
+W2-Q019	Nature Communications	2026	deepseek-v4-pro	bare	0.3182
+W2-Q019	Nature Communications	2026	deepseek-v4-pro	principles	0.25
+W2-Q019	Nature Communications	2026	deepseek-v4-pro	recall	0.0
+W2-Q019	Nature Communications	2026	deepseek-v4-pro	sham	0.3068
+W2-Q020	PLOS Computational Biology	2026	deepseek-v4-pro	bare	0.1711
+W2-Q020	PLOS Computational Biology	2026	deepseek-v4-pro	principles	0.2763
+W2-Q020	PLOS Computational Biology	2026	deepseek-v4-pro	recall	0.0
+W2-Q020	PLOS Computational Biology	2026	deepseek-v4-pro	sham	0.1053
+W2-Q021	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	bare	0.4167
+W2-Q021	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	principles	0.4444
+W2-Q021	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	recall	0.0
+W2-Q021	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	sham	0.3056
+W2-Q022	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	bare	0.6
+W2-Q022	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	principles	0.525
+W2-Q022	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	recall	0.0
+W2-Q022	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	sham	0.525
+W2-Q023	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	bare	0.2308
+W2-Q023	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	principles	0.2692
+W2-Q023	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	recall	0.0
+W2-Q023	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	sham	0.2115
+W2-Q024	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	bare	0.2125
+W2-Q024	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	principles	0.0
+W2-Q024	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	recall	0.0
+W2-Q024	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	sham	0.1625
+W2-Q025	PLOS ONE	2026	deepseek-v4-pro	bare	0.375
+W2-Q025	PLOS ONE	2026	deepseek-v4-pro	principles	0.4375
+W2-Q025	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q025	PLOS ONE	2026	deepseek-v4-pro	sham	0.3125
+W2-Q026	PLOS ONE	2026	deepseek-v4-pro	bare	0.3
+W2-Q026	PLOS ONE	2026	deepseek-v4-pro	principles	0.4
+W2-Q026	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q026	PLOS ONE	2026	deepseek-v4-pro	sham	0.2
+W2-Q027	PLOS ONE	2026	deepseek-v4-pro	bare	0.0714
+W2-Q027	PLOS ONE	2026	deepseek-v4-pro	principles	0.1786
+W2-Q027	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q027	PLOS ONE	2026	deepseek-v4-pro	sham	0.0
+W2-Q028	PLOS ONE	2026	deepseek-v4-pro	bare	0.5
+W2-Q028	PLOS ONE	2026	deepseek-v4-pro	principles	0.6111
+W2-Q028	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q028	PLOS ONE	2026	deepseek-v4-pro	sham	0.5278
+W2-Q029	PLOS ONE	2026	deepseek-v4-pro	bare	0.2045
+W2-Q029	PLOS ONE	2026	deepseek-v4-pro	principles	0.5682
+W2-Q029	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q029	PLOS ONE	2026	deepseek-v4-pro	sham	0.2273
+W2-Q030	PLOS ONE	2026	deepseek-v4-pro	bare	0.1607
+W2-Q030	PLOS ONE	2026	deepseek-v4-pro	principles	0.2679
+W2-Q030	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q030	PLOS ONE	2026	deepseek-v4-pro	sham	0.4286
+W2-Q031	PLOS ONE	2026	deepseek-v4-pro	bare	0.2895
+W2-Q031	PLOS ONE	2026	deepseek-v4-pro	principles	0.4605
+W2-Q031	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q031	PLOS ONE	2026	deepseek-v4-pro	sham	0.3947
+W2-Q032	PLOS ONE	2026	deepseek-v4-pro	bare	0.23
+W2-Q032	PLOS ONE	2026	deepseek-v4-pro	principles	0.35
+W2-Q032	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q032	PLOS ONE	2026	deepseek-v4-pro	sham	0.27
+W2-Q033	PLOS Pathogens	2026	deepseek-v4-pro	bare	0.1667
+W2-Q033	PLOS Pathogens	2026	deepseek-v4-pro	principles	0.125
+W2-Q033	PLOS Pathogens	2026	deepseek-v4-pro	recall	0.0
+W2-Q033	PLOS Pathogens	2026	deepseek-v4-pro	sham	0.0
+W2-Q034	PLOS Pathogens	2026	deepseek-v4-pro	bare	0.3056
+W2-Q034	PLOS Pathogens	2026	deepseek-v4-pro	principles	0.1389
+W2-Q034	PLOS Pathogens	2026	deepseek-v4-pro	recall	0.0
+W2-Q034	PLOS Pathogens	2026	deepseek-v4-pro	sham	0.1111
+W2-Q035	PLOS Pathogens	2026	deepseek-v4-pro	bare	0.2639
+W2-Q035	PLOS Pathogens	2026	deepseek-v4-pro	principles	0.3056
+W2-Q035	PLOS Pathogens	2026	deepseek-v4-pro	recall	0.0
+W2-Q035	PLOS Pathogens	2026	deepseek-v4-pro	sham	0.1528
+W2-Q101	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	bare	0.15
+W2-Q101	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	principles	0.275
+W2-Q101	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	recall	0.0
+W2-Q101	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	sham	0.275
+W2-Q102	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	bare	0.4107
+W2-Q102	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	principles	0.3571
+W2-Q102	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	recall	0.0
+W2-Q102	PLOS Neglected Tropical Diseases	2026	deepseek-v4-pro	sham	0.2857
+W2-Q103	PLOS ONE	2026	deepseek-v4-pro	bare	0.3182
+W2-Q103	PLOS ONE	2026	deepseek-v4-pro	principles	0.3182
+W2-Q103	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q103	PLOS ONE	2026	deepseek-v4-pro	sham	0.1136
+W2-Q104	PLOS ONE	2026	deepseek-v4-pro	bare	0.3611
+W2-Q104	PLOS ONE	2026	deepseek-v4-pro	principles	0.2222
+W2-Q104	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q104	PLOS ONE	2026	deepseek-v4-pro	sham	0.1667
+W2-Q105	PLOS ONE	2026	deepseek-v4-pro	bare	0.1458
+W2-Q105	PLOS ONE	2026	deepseek-v4-pro	principles	0.2708
+W2-Q105	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q105	PLOS ONE	2026	deepseek-v4-pro	sham	0.3125
+W2-Q106	PLOS ONE	2026	deepseek-v4-pro	bare	0.1
+W2-Q106	PLOS ONE	2026	deepseek-v4-pro	principles	0.2667
+W2-Q106	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q106	PLOS ONE	2026	deepseek-v4-pro	sham	0.2833
+W2-Q107	PLOS ONE	2026	deepseek-v4-pro	bare	0.25
+W2-Q107	PLOS ONE	2026	deepseek-v4-pro	principles	0.275
+W2-Q107	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q107	PLOS ONE	2026	deepseek-v4-pro	sham	0.2
+W2-Q108	PLOS ONE	2026	deepseek-v4-pro	bare	0.125
+W2-Q108	PLOS ONE	2026	deepseek-v4-pro	principles	0.3958
+W2-Q108	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q108	PLOS ONE	2026	deepseek-v4-pro	sham	0.3333
+W2-Q109	PLOS ONE	2026	deepseek-v4-pro	bare	0.0
+W2-Q109	PLOS ONE	2026	deepseek-v4-pro	principles	0.4
+W2-Q109	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q109	PLOS ONE	2026	deepseek-v4-pro	sham	0.05
+W2-Q110	PLOS ONE	2026	deepseek-v4-pro	bare	0.4091
+W2-Q110	PLOS ONE	2026	deepseek-v4-pro	principles	0.4432
+W2-Q110	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q110	PLOS ONE	2026	deepseek-v4-pro	sham	0.4205
+W2-Q111	PLOS ONE	2026	deepseek-v4-pro	bare	0.5357
+W2-Q111	PLOS ONE	2026	deepseek-v4-pro	principles	0.7143
+W2-Q111	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q111	PLOS ONE	2026	deepseek-v4-pro	sham	0.4286
+W2-Q112	PLOS ONE	2026	deepseek-v4-pro	bare	0.0
+W2-Q112	PLOS ONE	2026	deepseek-v4-pro	principles	0.0
+W2-Q112	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q112	PLOS ONE	2026	deepseek-v4-pro	sham	0.0
+W2-Q113	PLOS ONE	2026	deepseek-v4-pro	bare	0.25
+W2-Q113	PLOS ONE	2026	deepseek-v4-pro	principles	0.125
+W2-Q113	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q113	PLOS ONE	2026	deepseek-v4-pro	sham	0.25
+W2-Q114	PLOS ONE	2026	deepseek-v4-pro	bare	0.4
+W2-Q114	PLOS ONE	2026	deepseek-v4-pro	principles	0.5
+W2-Q114	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q114	PLOS ONE	2026	deepseek-v4-pro	sham	0.25
+W2-Q115	PLOS ONE	2026	deepseek-v4-pro	bare	0.1406
+W2-Q115	PLOS ONE	2026	deepseek-v4-pro	principles	0.1719
+W2-Q115	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q115	PLOS ONE	2026	deepseek-v4-pro	sham	0.2031
+W2-Q116	PLOS ONE	2026	deepseek-v4-pro	bare	0.0
+W2-Q116	PLOS ONE	2026	deepseek-v4-pro	principles	0.0
+W2-Q116	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q116	PLOS ONE	2026	deepseek-v4-pro	sham	0.0
+W2-Q117	PLOS ONE	2026	deepseek-v4-pro	bare	0.0
+W2-Q117	PLOS ONE	2026	deepseek-v4-pro	principles	0.0833
+W2-Q117	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q117	PLOS ONE	2026	deepseek-v4-pro	sham	0.0
+W2-Q118	PLOS ONE	2026	deepseek-v4-pro	bare	0.2619
+W2-Q118	PLOS ONE	2026	deepseek-v4-pro	principles	0.131
+W2-Q118	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q118	PLOS ONE	2026	deepseek-v4-pro	sham	0.2381
+W2-Q119	PLOS ONE	2026	deepseek-v4-pro	bare	0.1333
+W2-Q119	PLOS ONE	2026	deepseek-v4-pro	principles	0.3667
+W2-Q119	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q119	PLOS ONE	2026	deepseek-v4-pro	sham	0.25
+W2-Q120	PLOS ONE	2026	deepseek-v4-pro	bare	0.0625
+W2-Q120	PLOS ONE	2026	deepseek-v4-pro	principles	0.5
+W2-Q120	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q120	PLOS ONE	2026	deepseek-v4-pro	sham	0.0
+W2-Q121	PLOS ONE	2026	deepseek-v4-pro	bare	0.45
+W2-Q121	PLOS ONE	2026	deepseek-v4-pro	principles	0.3
+W2-Q121	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q121	PLOS ONE	2026	deepseek-v4-pro	sham	0.2
+W2-Q122	PLOS ONE	2026	deepseek-v4-pro	bare	0.5
+W2-Q122	PLOS ONE	2026	deepseek-v4-pro	principles	0.75
+W2-Q122	PLOS ONE	2026	deepseek-v4-pro	recall	0.0
+W2-Q122	PLOS ONE	2026	deepseek-v4-pro	sham	0.5714
+W2-Q123	Communications Biology	2025	deepseek-v4-pro	bare	0.1806
+W2-Q123	Communications Biology	2025	deepseek-v4-pro	principles	0.2361
+W2-Q123	Communications Biology	2025	deepseek-v4-pro	recall	0.0
+W2-Q123	Communications Biology	2025	deepseek-v4-pro	sham	0.0556
+W2-Q124	PLOS Biology	2025	deepseek-v4-pro	bare	0.1842
+W2-Q124	PLOS Biology	2025	deepseek-v4-pro	principles	0.1579
+W2-Q124	PLOS Biology	2025	deepseek-v4-pro	recall	0.0
+W2-Q124	PLOS Biology	2025	deepseek-v4-pro	sham	0.1184
+W2-Q125	PLOS Computational Biology	2025	deepseek-v4-pro	bare	0.25
+W2-Q125	PLOS Computational Biology	2025	deepseek-v4-pro	principles	0.4167
+W2-Q125	PLOS Computational Biology	2025	deepseek-v4-pro	recall	0.0
+W2-Q125	PLOS Computational Biology	2025	deepseek-v4-pro	sham	0.125
+W2-Q001	Nature Communications	2026	kimi-k3	bare	0.2333
+W2-Q001	Nature Communications	2026	kimi-k3	principles	0.2833
+W2-Q001	Nature Communications	2026	kimi-k3	recall	0.05
+W2-Q001	Nature Communications	2026	kimi-k3	sham	0.1667
+W2-Q002	PLOS Computational Biology	2026	kimi-k3	bare	0.5
+W2-Q002	PLOS Computational Biology	2026	kimi-k3	principles	0.6111
+W2-Q002	PLOS Computational Biology	2026	kimi-k3	recall	0.0
+W2-Q002	PLOS Computational Biology	2026	kimi-k3	sham	0.5278
+W2-Q003	PLOS Neglected Tropical Diseases	2026	kimi-k3	bare	0.1562
+W2-Q003	PLOS Neglected Tropical Diseases	2026	kimi-k3	principles	0.0938
+W2-Q003	PLOS Neglected Tropical Diseases	2026	kimi-k3	recall	0.125
+W2-Q003	PLOS Neglected Tropical Diseases	2026	kimi-k3	sham	0.0312
+W2-Q004	PLOS ONE	2026	kimi-k3	bare	0.1364
+W2-Q004	PLOS ONE	2026	kimi-k3	principles	0.4773
+W2-Q004	PLOS ONE	2026	kimi-k3	recall	0.6818
+W2-Q004	PLOS ONE	2026	kimi-k3	sham	0.3977
+W2-Q005	PLOS Pathogens	2026	kimi-k3	bare	0.4167
+W2-Q005	PLOS Pathogens	2026	kimi-k3	principles	0.5
+W2-Q005	PLOS Pathogens	2026	kimi-k3	recall	0.375
+W2-Q005	PLOS Pathogens	2026	kimi-k3	sham	0.4583
+W2-Q006	eLife	2026	kimi-k3	bare	0.375
+W2-Q006	eLife	2026	kimi-k3	principles	0.3333
+W2-Q006	eLife	2026	kimi-k3	recall	0.375
+W2-Q006	eLife	2026	kimi-k3	sham	0.2083
+W2-Q007	Nature Communications	2026	kimi-k3	bare	0.4375
+W2-Q007	Nature Communications	2026	kimi-k3	principles	0.1875
+W2-Q007	Nature Communications	2026	kimi-k3	recall	0.0
+W2-Q007	Nature Communications	2026	kimi-k3	sham	0.5
+W2-Q008	PLOS Neglected Tropical Diseases	2026	kimi-k3	bare	0.25
+W2-Q008	PLOS Neglected Tropical Diseases	2026	kimi-k3	principles	0.5
+W2-Q008	PLOS Neglected Tropical Diseases	2026	kimi-k3	recall	0.125
+W2-Q008	PLOS Neglected Tropical Diseases	2026	kimi-k3	sham	0.5
+W2-Q009	PLOS ONE	2026	kimi-k3	bare	0.3906
+W2-Q009	PLOS ONE	2026	kimi-k3	principles	0.4531
+W2-Q009	PLOS ONE	2026	kimi-k3	recall	0.125
+W2-Q009	PLOS ONE	2026	kimi-k3	sham	0.4688
+W2-Q010	PLOS Computational Biology	2026	kimi-k3	bare	0.3542
+W2-Q010	PLOS Computational Biology	2026	kimi-k3	principles	0.3333
+W2-Q010	PLOS Computational Biology	2026	kimi-k3	recall	0.0417
+W2-Q010	PLOS Computational Biology	2026	kimi-k3	sham	0.125
+W2-Q011	Nature	2026	kimi-k3	bare	0.0833
+W2-Q011	Nature	2026	kimi-k3	principles	0.1875
+W2-Q011	Nature	2026	kimi-k3	recall	0.0
+W2-Q011	Nature	2026	kimi-k3	sham	0.0625
+W2-Q012	Nature Communications	2026	kimi-k3	bare	0.2
+W2-Q012	Nature Communications	2026	kimi-k3	principles	0.25
+W2-Q012	Nature Communications	2026	kimi-k3	recall	0.15
+W2-Q012	Nature Communications	2026	kimi-k3	sham	0.3
+W2-Q013	Nature Communications	2026	kimi-k3	bare	0.8333
+W2-Q013	Nature Communications	2026	kimi-k3	principles	0.6667
+W2-Q013	Nature Communications	2026	kimi-k3	recall	0.4583
+W2-Q013	Nature Communications	2026	kimi-k3	sham	0.625
+W2-Q014	Nature Communications	2026	kimi-k3	bare	0.5833
+W2-Q014	Nature Communications	2026	kimi-k3	principles	0.4444
+W2-Q014	Nature Communications	2026	kimi-k3	recall	0.3333
+W2-Q014	Nature Communications	2026	kimi-k3	sham	0.4722
+W2-Q015	Nature Communications	2026	kimi-k3	bare	0.2727
+W2-Q015	Nature Communications	2026	kimi-k3	principles	0.2727
+W2-Q015	Nature Communications	2026	kimi-k3	recall	0.0
+W2-Q015	Nature Communications	2026	kimi-k3	sham	0.2273
+W2-Q016	Nature Communications	2026	kimi-k3	bare	0.2308
+W2-Q016	Nature Communications	2026	kimi-k3	principles	0.1538
+W2-Q016	Nature Communications	2026	kimi-k3	recall	0.0
+W2-Q016	Nature Communications	2026	kimi-k3	sham	0.1923
+W2-Q017	Nature Communications	2026	kimi-k3	bare	0.3393
+W2-Q017	Nature Communications	2026	kimi-k3	principles	0.0893
+W2-Q017	Nature Communications	2026	kimi-k3	recall	0.1071
+W2-Q017	Nature Communications	2026	kimi-k3	sham	0.25
+W2-Q018	Nature Communications	2026	kimi-k3	bare	0.3971
+W2-Q018	Nature Communications	2026	kimi-k3	principles	0.2059
+W2-Q018	Nature Communications	2026	kimi-k3	recall	0.0882
+W2-Q018	Nature Communications	2026	kimi-k3	sham	0.3971
+W2-Q019	Nature Communications	2026	kimi-k3	bare	0.3295
+W2-Q019	Nature Communications	2026	kimi-k3	principles	0.5341
+W2-Q019	Nature Communications	2026	kimi-k3	recall	0.2841
+W2-Q019	Nature Communications	2026	kimi-k3	sham	0.3409
+W2-Q020	PLOS Computational Biology	2026	kimi-k3	bare	0.4079
+W2-Q020	PLOS Computational Biology	2026	kimi-k3	principles	0.2105
+W2-Q020	PLOS Computational Biology	2026	kimi-k3	recall	0.0
+W2-Q020	PLOS Computational Biology	2026	kimi-k3	sham	0.2632
+W2-Q021	PLOS Neglected Tropical Diseases	2026	kimi-k3	bare	0.5278
+W2-Q021	PLOS Neglected Tropical Diseases	2026	kimi-k3	principles	0.25
+W2-Q021	PLOS Neglected Tropical Diseases	2026	kimi-k3	recall	0.4444
+W2-Q021	PLOS Neglected Tropical Diseases	2026	kimi-k3	sham	0.6111
+W2-Q022	PLOS Neglected Tropical Diseases	2026	kimi-k3	bare	0.525
+W2-Q022	PLOS Neglected Tropical Diseases	2026	kimi-k3	principles	0.625
+W2-Q022	PLOS Neglected Tropical Diseases	2026	kimi-k3	recall	0.1
+W2-Q022	PLOS Neglected Tropical Diseases	2026	kimi-k3	sham	0.525
+W2-Q023	PLOS Neglected Tropical Diseases	2026	kimi-k3	bare	0.2885
+W2-Q023	PLOS Neglected Tropical Diseases	2026	kimi-k3	principles	0.2308
+W2-Q023	PLOS Neglected Tropical Diseases	2026	kimi-k3	recall	0.3462
+W2-Q023	PLOS Neglected Tropical Diseases	2026	kimi-k3	sham	0.1346
+W2-Q024	PLOS Neglected Tropical Diseases	2026	kimi-k3	bare	0.275
+W2-Q024	PLOS Neglected Tropical Diseases	2026	kimi-k3	principles	0.15
+W2-Q024	PLOS Neglected Tropical Diseases	2026	kimi-k3	recall	0.2375
+W2-Q024	PLOS Neglected Tropical Diseases	2026	kimi-k3	sham	0.325
+W2-Q025	PLOS ONE	2026	kimi-k3	bare	0.6875
+W2-Q025	PLOS ONE	2026	kimi-k3	principles	0.75
+W2-Q025	PLOS ONE	2026	kimi-k3	recall	0.0
+W2-Q025	PLOS ONE	2026	kimi-k3	sham	0.5
+W2-Q026	PLOS ONE	2026	kimi-k3	bare	0.2
+W2-Q026	PLOS ONE	2026	kimi-k3	principles	0.35
+W2-Q026	PLOS ONE	2026	kimi-k3	recall	0.45
+W2-Q026	PLOS ONE	2026	kimi-k3	sham	0.2
+W2-Q027	PLOS ONE	2026	kimi-k3	bare	0.3571
+W2-Q027	PLOS ONE	2026	kimi-k3	principles	0.0
+W2-Q027	PLOS ONE	2026	kimi-k3	recall	0.0
+W2-Q027	PLOS ONE	2026	kimi-k3	sham	0.1071
+W2-Q028	PLOS ONE	2026	kimi-k3	bare	0.6944
+W2-Q028	PLOS ONE	2026	kimi-k3	principles	0.6944
+W2-Q028	PLOS ONE	2026	kimi-k3	recall	0.2222
+W2-Q028	PLOS ONE	2026	kimi-k3	sham	0.6667
+W2-Q029	PLOS ONE	2026	kimi-k3	bare	0.5455
+W2-Q029	PLOS ONE	2026	kimi-k3	principles	0.7045
+W2-Q029	PLOS ONE	2026	kimi-k3	recall	0.1818
+W2-Q029	PLOS ONE	2026	kimi-k3	sham	0.4773
+W2-Q030	PLOS ONE	2026	kimi-k3	bare	0.3214
+W2-Q030	PLOS ONE	2026	kimi-k3	principles	0.4286
+W2-Q030	PLOS ONE	2026	kimi-k3	recall	0.0893
+W2-Q030	PLOS ONE	2026	kimi-k3	sham	0.5179
+W2-Q031	PLOS ONE	2026	kimi-k3	bare	0.1974
+W2-Q031	PLOS ONE	2026	kimi-k3	principles	0.4737
+W2-Q031	PLOS ONE	2026	kimi-k3	recall	0.0
+W2-Q031	PLOS ONE	2026	kimi-k3	sham	0.3816
+W2-Q032	PLOS ONE	2026	kimi-k3	bare	0.39
+W2-Q032	PLOS ONE	2026	kimi-k3	principles	0.22
+W2-Q032	PLOS ONE	2026	kimi-k3	recall	0.17
+W2-Q032	PLOS ONE	2026	kimi-k3	sham	0.17
+W2-Q033	PLOS Pathogens	2026	kimi-k3	bare	0.25
+W2-Q033	PLOS Pathogens	2026	kimi-k3	principles	0.2917
+W2-Q033	PLOS Pathogens	2026	kimi-k3	recall	0.0
+W2-Q033	PLOS Pathogens	2026	kimi-k3	sham	0.0
+W2-Q034	PLOS Pathogens	2026	kimi-k3	bare	0.0833
+W2-Q034	PLOS Pathogens	2026	kimi-k3	principles	0.2778
+W2-Q034	PLOS Pathogens	2026	kimi-k3	recall	0.1111
+W2-Q034	PLOS Pathogens	2026	kimi-k3	sham	0.25
+W2-Q035	PLOS Pathogens	2026	kimi-k3	bare	0.0833
+W2-Q035	PLOS Pathogens	2026	kimi-k3	principles	0.2222
+W2-Q035	PLOS Pathogens	2026	kimi-k3	recall	0.0
+W2-Q035	PLOS Pathogens	2026	kimi-k3	sham	0.3056
+W2-Q101	PLOS Neglected Tropical Diseases	2026	kimi-k3	bare	0.4
+W2-Q101	PLOS Neglected Tropical Diseases	2026	kimi-k3	principles	0.275
+W2-Q101	PLOS Neglected Tropical Diseases	2026	kimi-k3	recall	0.125
+W2-Q101	PLOS Neglected Tropical Diseases	2026	kimi-k3	sham	0.325
+W2-Q102	PLOS Neglected Tropical Diseases	2026	kimi-k3	bare	0.4107
+W2-Q102	PLOS Neglected Tropical Diseases	2026	kimi-k3	principles	0.3036
+W2-Q102	PLOS Neglected Tropical Diseases	2026	kimi-k3	recall	0.0
+W2-Q102	PLOS Neglected Tropical Diseases	2026	kimi-k3	sham	0.3393
+W2-Q103	PLOS ONE	2026	kimi-k3	bare	0.1591
+W2-Q103	PLOS ONE	2026	kimi-k3	principles	0.3864
+W2-Q103	PLOS ONE	2026	kimi-k3	recall	0.0
+W2-Q103	PLOS ONE	2026	kimi-k3	sham	0.1818
+W2-Q104	PLOS ONE	2026	kimi-k3	bare	0.25
+W2-Q104	PLOS ONE	2026	kimi-k3	principles	0.5
+W2-Q104	PLOS ONE	2026	kimi-k3	recall	0.0
+W2-Q104	PLOS ONE	2026	kimi-k3	sham	0.25
+W2-Q105	PLOS ONE	2026	kimi-k3	bare	0.3542
+W2-Q105	PLOS ONE	2026	kimi-k3	principles	0.4375
+W2-Q105	PLOS ONE	2026	kimi-k3	recall	0.2708
+W2-Q105	PLOS ONE	2026	kimi-k3	sham	0.4167
+W2-Q106	PLOS ONE	2026	kimi-k3	bare	0.1167
+W2-Q106	PLOS ONE	2026	kimi-k3	principles	0.4167
+W2-Q106	PLOS ONE	2026	kimi-k3	recall	0.5167
+W2-Q106	PLOS ONE	2026	kimi-k3	sham	0.4167
+W2-Q107	PLOS ONE	2026	kimi-k3	bare	0.35
+W2-Q107	PLOS ONE	2026	kimi-k3	principles	0.4
+W2-Q107	PLOS ONE	2026	kimi-k3	recall	0.25
+W2-Q107	PLOS ONE	2026	kimi-k3	sham	0.3
+W2-Q108	PLOS ONE	2026	kimi-k3	bare	0.4375
+W2-Q108	PLOS ONE	2026	kimi-k3	principles	0.6042
+W2-Q108	PLOS ONE	2026	kimi-k3	recall	0.0
+W2-Q108	PLOS ONE	2026	kimi-k3	sham	0.4792
+W2-Q109	PLOS ONE	2026	kimi-k3	bare	0.45
+W2-Q109	PLOS ONE	2026	kimi-k3	principles	0.55
+W2-Q109	PLOS ONE	2026	kimi-k3	recall	0.5
+W2-Q109	PLOS ONE	2026	kimi-k3	sham	0.2
+W2-Q110	PLOS ONE	2026	kimi-k3	bare	0.5795
+W2-Q110	PLOS ONE	2026	kimi-k3	principles	0.4205
+W2-Q110	PLOS ONE	2026	kimi-k3	recall	0.0
+W2-Q110	PLOS ONE	2026	kimi-k3	sham	0.6136
+W2-Q111	PLOS ONE	2026	kimi-k3	bare	0.3929
+W2-Q111	PLOS ONE	2026	kimi-k3	principles	0.0
+W2-Q111	PLOS ONE	2026	kimi-k3	recall	0.0
+W2-Q111	PLOS ONE	2026	kimi-k3	sham	0.0
+W2-Q112	PLOS ONE	2026	kimi-k3	bare	0.0
+W2-Q112	PLOS ONE	2026	kimi-k3	principles	0.125
+W2-Q112	PLOS ONE	2026	kimi-k3	recall	0.0
+W2-Q112	PLOS ONE	2026	kimi-k3	sham	0.0
+W2-Q113	PLOS ONE	2026	kimi-k3	bare	0.0
+W2-Q113	PLOS ONE	2026	kimi-k3	principles	0.25
+W2-Q113	PLOS ONE	2026	kimi-k3	recall	0.0
+W2-Q113	PLOS ONE	2026	kimi-k3	sham	0.25
+W2-Q114	PLOS ONE	2026	kimi-k3	bare	0.6
+W2-Q114	PLOS ONE	2026	kimi-k3	principles	0.3
+W2-Q114	PLOS ONE	2026	kimi-k3	recall	0.2
+W2-Q114	PLOS ONE	2026	kimi-k3	sham	0.35
+W2-Q115	PLOS ONE	2026	kimi-k3	bare	0.0938
+W2-Q115	PLOS ONE	2026	kimi-k3	principles	0.375
+W2-Q115	PLOS ONE	2026	kimi-k3	recall	0.1719
+W2-Q115	PLOS ONE	2026	kimi-k3	sham	0.2031
+W2-Q116	PLOS ONE	2026	kimi-k3	bare	0.125
+W2-Q116	PLOS ONE	2026	kimi-k3	principles	0.0
+W2-Q116	PLOS ONE	2026	kimi-k3	recall	0.0
+W2-Q116	PLOS ONE	2026	kimi-k3	sham	0.0
+W2-Q117	PLOS ONE	2026	kimi-k3	bare	0.3333
+W2-Q117	PLOS ONE	2026	kimi-k3	principles	0.3333
+W2-Q117	PLOS ONE	2026	kimi-k3	recall	0.0
+W2-Q117	PLOS ONE	2026	kimi-k3	sham	0.0
+W2-Q118	PLOS ONE	2026	kimi-k3	bare	0.1667
+W2-Q118	PLOS ONE	2026	kimi-k3	principles	0.2976
+W2-Q118	PLOS ONE	2026	kimi-k3	recall	0.0833
+W2-Q118	PLOS ONE	2026	kimi-k3	sham	0.3214
+W2-Q119	PLOS ONE	2026	kimi-k3	bare	0.2667
+W2-Q119	PLOS ONE	2026	kimi-k3	principles	0.4833
+W2-Q119	PLOS ONE	2026	kimi-k3	recall	0.0833
+W2-Q119	PLOS ONE	2026	kimi-k3	sham	0.25
+W2-Q120	PLOS ONE	2026	kimi-k3	bare	0.3125
+W2-Q120	PLOS ONE	2026	kimi-k3	principles	0.1875
+W2-Q120	PLOS ONE	2026	kimi-k3	recall	0.0
+W2-Q120	PLOS ONE	2026	kimi-k3	sham	0.5
+W2-Q121	PLOS ONE	2026	kimi-k3	bare	0.45
+W2-Q121	PLOS ONE	2026	kimi-k3	principles	0.35
+W2-Q121	PLOS ONE	2026	kimi-k3	recall	0.2
+W2-Q121	PLOS ONE	2026	kimi-k3	sham	0.35
+W2-Q122	PLOS ONE	2026	kimi-k3	bare	0.7857
+W2-Q122	PLOS ONE	2026	kimi-k3	principles	0.8214
+W2-Q122	PLOS ONE	2026	kimi-k3	recall	0.6786
+W2-Q122	PLOS ONE	2026	kimi-k3	sham	0.8929
+W2-Q123	Communications Biology	2025	kimi-k3	bare	0.1667
+W2-Q123	Communications Biology	2025	kimi-k3	principles	0.1528
+W2-Q123	Communications Biology	2025	kimi-k3	recall	0.0556
+W2-Q123	Communications Biology	2025	kimi-k3	sham	0.2083
+W2-Q124	PLOS Biology	2025	kimi-k3	bare	0.3158
+W2-Q124	PLOS Biology	2025	kimi-k3	principles	0.1711
+W2-Q124	PLOS Biology	2025	kimi-k3	recall	0.0
+W2-Q124	PLOS Biology	2025	kimi-k3	sham	0.3158
+W2-Q125	PLOS Computational Biology	2025	kimi-k3	bare	0.375
+W2-Q125	PLOS Computational Biology	2025	kimi-k3	principles	0.3542
+W2-Q125	PLOS Computational Biology	2025	kimi-k3	recall	0.0
+W2-Q125	PLOS Computational Biology	2025	kimi-k3	sham	0.3958

@@ -1,0 +1,7 @@
+table	column	plotting_role
+panel_d_patristic.tsv	run_id	observation_key
+panel_d_patristic.tsv	scenario	grouping_or_display_class
+panel_d_patristic.tsv	tips	grouping_or_display_class
+panel_d_patristic.tsv	rate_class	grouping_or_display_class
+panel_d_patristic.tsv	patristic_pearson	plotted_value
+panel_d_patristic.tsv	criterion	annotation_or_source_metadata
