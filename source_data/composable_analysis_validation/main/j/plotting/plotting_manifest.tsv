@@ -1,7 +1,2 @@
-table	column	plotting_role
-panel_h_bayes_truth.tsv	check	annotation_or_source_metadata
-panel_h_bayes_truth.tsv	n_pass	plotted_value
-panel_h_bayes_truth.tsv	n_total	plotted_value
-panel_h_bayes_truth.tsv	threshold	annotation_or_source_metadata
-panel_h_bayes_truth.tsv	note	annotation_or_source_metadata
-panel_h_bayes_truth.tsv	source	annotation_or_source_metadata
+table	role	x	y
+panel_i_interception.tsv	four diagnostic checks plus wrong-root and correct-root strata	n/total	check

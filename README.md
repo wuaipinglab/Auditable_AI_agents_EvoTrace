@@ -37,6 +37,8 @@ Within each theme:
 - `supplement*`, `supplementary_*`, and `boundary_audit/` contain the corresponding Extended Data panels, as mapped above.
 - Each panel-level directory contains a `plotting/` folder with the final display table(s).
 
+Panel directory letters follow the final figure files, including Fig. 3i–j and Fig. 6i. Historical table filenames are retained for provenance and need not repeat the final panel letter.
+
 A representative path is:
 
 ```text
