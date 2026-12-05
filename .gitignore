@@ -5,3 +5,4 @@ __pycache__/
 *.tmp
 *.log
 .env
+panel_summary.json
