@@ -73,6 +73,6 @@ Accordingly, this repository supports figure-data inspection and reuse, but is n
 
 If you use these data, please cite:
 
-> _Auditable AI agents for verifiable end-to-end scientific analysis_ (manuscript under review).
+> _Auditable AI agents for verifiable end-to-end scientific analysis_ (manuscript submitted for publication).
 
 A formal data license and permanent archival identifier will be added by the authors before public release.
